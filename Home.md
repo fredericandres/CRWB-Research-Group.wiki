@@ -227,7 +227,7 @@ due to your diabetes”. Because of your rate of cholesterol, I cannot recommend
 – Transparency: RSbench checks if the RS provides information at the user to understand the reasoning which it uses to recommend.
 
 
-References:
+
 
 
 [1] Johan Aberg. 2009. An evaluation of a meal planning system: ease of use and perceived usefulness. In Proceedings of the 23rd British HCI Group Annual Conference on People and Computers: Celebrating People and Technology (BCS-HCI '09). British Computer Society, Swinton, UK, UK, 278-287

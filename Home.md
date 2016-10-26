@@ -18,17 +18,15 @@ Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai 
 The CRWB Recommendation benchmark focuses on the evaluation of the recommendation algorithms to help users in their decision making regarding cooking recipe, ingredient and health related constraints.
 CRWB RSbench will evaluate recommendation services defined by an appropriateness function Urec, which predicts the appropriateness of a cooking recipe or ingredient i of a Set of cooking recipes or ingredients I, for a specific user c of a Set of users C: Urec(i,c): C x I -> R+, appropriateness score for a given user c and cooking recipe or ingredient i. 
 
-![RSbench purpose](https://cloud.githubusercontent.com/assets/9721645/19717861/a246de9e-9b9d-11e6-900a-2e5afcabfef5.png)
-Figure 1: CRWB RSbench purpose
-
 
 ## 2) What to evaluate:
 
-### 2.1) Cooking recipes: recipe or ingredient to be recommended. Ranked by relevance and complexity.
+### 2.1) CRWB Cooking recipes corpus.
+The purpose is to be able to evaluate the recommendation algorithm of recipe or ingredient and the quality of the results of the recommendation often ranked by relevance and/or recipe complexity.
+Fig 2 introduces the CRWB schema of cooking recipe and Ontology.
 
 ![CRWBvoc](https://cloud.githubusercontent.com/assets/9721645/19723389/137aa722-9bb6-11e6-9ba4-25f5ea9f1c9a.png)
-Figure 2: CRWB Dataset and CRWBvoc Ontology
-
+Figure 2: CRWB Schema and CRWBvoc Ontology
 
 CRWBvoc ontology provides a multi-lingual classification of ingredients based on four dimensions: (i) the general description of each ingredient; (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.
 
@@ -37,38 +35,35 @@ sample of CRWB cooking recipe record
 ![Cooking Recipe Record](https://cloud.githubusercontent.com/assets/9721645/19731546/bb8d30de-9bd8-11e6-95d9-2094f3835e1b.png)
 Figure 3: one CRWB record in 4 languages
 
-
-Subjective Attribute
-•	Level of use (D, O)
-•	Utility (D, O)
-•	Score (D, O)
-•	Type of Problems where can be used (D, O)
-
-2.2) Users: Users profile interests, goals, etc. 
+It will be important to take into account subjective features (score, level of difficulty, cost, duration).
 
 
-Personal data 
-•	ID
-•	Name,
-•	Address
-•	Sex
-•	Age
-•	Relationship status
+2.2) Users: Users profile 
+
+CRWB dataset include the Users profile, behavior, food  interest.
+
+Personal data
+* * ID
+* * Name
+* * Address
+* * Sex
+* * Age
+* * Relationship status
 
 Physical features 
-•	Size
-•	Weight
-•	Physical defects
+* * Size
+* * Weight
+* * Physical defects
 User type 
-•	Salaryman, Student, research, etc.
+* * Salaryman, Student, research, etc.
 Languages
 Food Tastes 
-•	Flavors
-•	Textures
+* * Flavors
+* * Textures
 Education Level of the education: PhD, etc.
 Occupation
 Socio-cultural aspects
-•	Behavior patterns, needs, cultural behavior
+* * Behavior patterns, needs, cultural behavior
 Economic aspect
 Vegan/Lacto-Vegetarian/Lacto-ovo vegetarian/ Flexitarian/non-vegan
 Most influential sectors Networks of friends, etc.
@@ -78,28 +73,27 @@ Cookbook classification (by color, by author's last name, by subject matter, by 
 
 ### 2.3) Transactions:
 
-We list the Recipe recommendation algorithms to be evaluated
+We list the types of recommendation to be evaluated by CRWB RSbench
 
 
-
-Fig 1: Taxonomy of recipe recommendation assessment
+![RSbench purpose](https://cloud.githubusercontent.com/assets/9721645/19717861/a246de9e-9b9d-11e6-900a-2e5afcabfef5.png)
+Figure 2:  Taxonomy of recipe recommendation assessment by CRWB RSbench 
 
 There are 4 metrics defined by CRWB RSbench to evaluate a recipe recommendation system or service: (1) its intelligent behavior, (2)  its knowledge representation, (3) its learning capabilities, and (4) its reasoning mechanism.
 
 
 ## 3. CRWB RSbench service to assess recipe recommendation system
 
-CRWB RSbench framework for assessing recipe recommender algorithm:
 
-We define the main assessment target of our CRWB RSbench as follows:
+We define the main assessment target of the CRWB RSbench as follows:
 •	Assessment of the knowledge acquisition mechanism based on learning algorithms.
 •	Assessment of the knowledge explicit modeling, representing all the knowledge about cooking recipe and ingredient necessary to be recommended.
 •	Assessment of the reasoning mechanism to infer cooking recipe and ingredient information from the stored CRWB corpus.
-•	Assessment of the criticality system based on the automatic inference capability of the recommendation algorithms to be evaluated.
+•	Assessment of the criticality of a recommendation system based on the automatic inference capability of the recommendation algorithms to be evaluated.
 
-4.1 CRWB semantic knowledge model
+3.1 CRWB semantic knowledge model 
 
-The main component of the CRWB RSbench  is the semantic knowledge model, providing the different types of knowledge t for cooking recipe recommendation. This knowledge must be updated because it requires learning mechanisms. 
+The main component of the CRWB RSbench  is the semantic knowledge model, providing the different types of knowledge for the assessment of the cooking recipe recommendation. This knowledge model will be updated because it requires learning mechanisms. 
 Finally, in order to
 exploit the knowledge, it uses a reasoning mechanism, which
 is responsible for recommending items using all the knowledge
@@ -107,8 +101,6 @@ available. Now, listed below are the different components of
 architecture:
 
 – CRWB Knowledge modeling: CRWB RSbench provides an fuzzy ontology representing the knowledge available in the CRWB cooking corpus. It enables to define reasoning mechanisms. 
-
-User model: personal information (age, gender, profession, and education), preferences, opinions, critiques,
 
 
 

@@ -1,7 +1,5 @@
 # Welcome to the CRWB-RSbench wiki!
 
-
-
 ## Cooking Recipe Benchmark Initiative for Recommendation Evaluation
 
 Frederic Andres, Hidetsugu  Nanba

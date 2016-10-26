@@ -18,7 +18,7 @@ Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai 
 The CRWB Recommendation benchmark focuses on the evaluation of the recommendation algorithms to help users in their decision making regarding cooking recipe, ingredient and health related constraints.
 CRWB RSbench will evaluate recommendation services defined by an appropriateness function Urec, which predicts the appropriateness of a cooking recipe or ingredient i of a Set of cooking recipes or ingredients I, for a specific user c of a Set of users C: Urec(i,c): C x I -> R+, appropriateness score for a given user c and cooking recipe or ingredient i. 
 
-![purpose](/Users/andres/Downloads/RS1.png)
+![RSbench purpose](https://cloud.githubusercontent.com/assets/9721645/19717861/a246de9e-9b9d-11e6-900a-2e5afcabfef5.png)
 
 
 ## 2) What to evaluate:

@@ -29,7 +29,10 @@ Figure 1: CRWB RSbench purpose
 ![CRWBvoc](https://cloud.githubusercontent.com/assets/9721645/19723389/137aa722-9bb6-11e6-9ba4-25f5ea9f1c9a.png)
 Figure 2: CRWB Dataset and CRWBvoc Ontology
 
+
 CRWBvoc ontology provides a classification of ingredients based on four dimensions: (i) the general description of each ingredient (name, branches that produce the ingredient, etc.); (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.
+
+
 
 
 

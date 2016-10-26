@@ -14,15 +14,16 @@ Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai 
 
 
 
-1) Goal of CRWB RSbench:
+
+## 1) Goal of CRWB RSbench:
 
 The CRWB Recommendation benchmark focuses on the evaluation of the recommendation algorithms to help users in their decision making regarding cooking recipe, ingredient and health related constraints.
 CRWB RSbench will evaluate recommendation services defined by an appropriateness function Urec, which predicts the appropriateness of a cooking recipe or ingredient i of a Set of cooking recipes or ingredients I, for a specific user c of a Set of users C: Urec(i): C x I -> R+
-RSbench will evaluate how recommender systems will define this appropriateness score for a given user s and cooking recipe or ingredient i. 
+RSbench will evaluate how recommendation systems will define this appropriateness score for a given user s and cooking recipe or ingredient i. 
 
-2) What to evaluate:
+## 2) What to evaluate:
 
-2.1) Cooking recipes: to be recommended. Ranked by relevance and complexity.
+### 2.1) Cooking recipes: to be recommended. Ranked by relevance and complexity.
 
 Recipe model:
 

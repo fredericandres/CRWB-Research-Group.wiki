@@ -1,1 +1,1 @@
-CRWB-RD Bench  CC 2016-2017 Copyright
+CRWB-RSbench  CC 2016-2017 Copyright

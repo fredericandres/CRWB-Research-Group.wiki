@@ -30,10 +30,12 @@ Figure 1: CRWB RSbench purpose
 Figure 2: CRWB Dataset and CRWBvoc Ontology
 
 
-CRWBvoc ontology provides a classification of ingredients based on four dimensions: (i) the general description of each ingredient (name, branches that produce the ingredient, etc.); (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.
+CRWBvoc ontology provides a multi-lingual classification of ingredients based on four dimensions: (i) the general description of each ingredient; (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.
 
+sample of CRWB cooking recipe record 
 
-
+![Cooking Recipe Record](https://cloud.githubusercontent.com/assets/9721645/19731546/bb8d30de-9bd8-11e6-95d9-2094f3835e1b.png)
+Figure 3: one CRWB record in 4 languages
 
 
 Subjective Attribute

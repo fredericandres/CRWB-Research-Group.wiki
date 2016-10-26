@@ -18,8 +18,7 @@ Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai 
 ## 1) Goal of CRWB RSbench:
 
 The CRWB Recommendation benchmark focuses on the evaluation of the recommendation algorithms to help users in their decision making regarding cooking recipe, ingredient and health related constraints.
-CRWB RSbench will evaluate recommendation services defined by an appropriateness function Urec, which predicts the appropriateness of a cooking recipe or ingredient i of a Set of cooking recipes or ingredients I, for a specific user c of a Set of users C: Urec(i): C x I -> R+
-RSbench will evaluate how recommendation systems will define this appropriateness score for a given user s and cooking recipe or ingredient i. 
+CRWB RSbench will evaluate recommendation services defined by an appropriateness function Urec, which predicts the appropriateness of a cooking recipe or ingredient i of a Set of cooking recipes or ingredients I, for a specific user c of a Set of users C: Urec(i,c): C x I -> R+, appropriateness score for a given user c and cooking recipe or ingredient i. 
 
 ## 2) What to evaluate:
 
@@ -28,29 +27,12 @@ RSbench will evaluate how recommendation systems will define this appropriatenes
 
 CRWBvoc ontology provides a full description of ingredients based on four dimensions: (i) the general description of each ingredient (name, branches that produce the ingredient, etc.); (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.
 
-General Ingredient attributes
-•	 Ingredient ID (I, D)
-•	 Name (I. D)
-•	Type of ingredient (I, D)
-•	Description (I, D)
-•	Localization (I, D)
-•	Producer of ingredient (I, D)
-•	Date of elaboration (I, D)
-•	Provider (I, D)
-•	Dimension (I,D)
-•	Version (I, D)
-•	Format (I, D)
-•	Components (I, S)
-•	Relationship between components (I, S)
-•	Constrains (I, S)
-•	Technical Requirements (I,S)
-•	Goal (I, F)
-•	Requirement cover (I, F)
+
 
 Subjective Attribute
 •	Level of use (D, O)
 •	Utility (D, O)
-•	Punctuation/Qualification (D, O)
+•	Score (D, O)
 •	Type of Problems where can be used (D, O)
 
 2.2) Users: Users profile interests, goals, etc. 

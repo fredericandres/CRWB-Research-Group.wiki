@@ -23,9 +23,8 @@ RSbench will evaluate how recommendation systems will define this appropriatenes
 
 ## 2) What to evaluate:
 
-### 2.1) Cooking recipes: to be recommended. Ranked by relevance and complexity.
+### 2.1) Cooking recipes: recipe or ingredient to be recommended. Ranked by relevance and complexity.
 
-Recipe model:
 
 CRWBvoc ontology provides a full description of ingredients based on four dimensions: (i) the general description of each ingredient (name, branches that produce the ingredient, etc.); (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.
 
@@ -86,7 +85,7 @@ Technological skills
 Cookbook classification (by color, by author's last name, by subject matter, by cookbook size, by usage, by geographic location, by publication date) or no cookbook
 
 
-2.3) Transactions:
+### 2.3) Transactions:
 
 We list the Recipe recommendation algorithms to be evaluated
 
@@ -97,7 +96,7 @@ Fig 1: Taxonomy of recipe recommendation assessment
 There are 4 metrics defined by CRWB RSbench to evaluate a recipe recommendation system or service: (1) its intelligent behavior, (2)  its knowledge representation, (3) its learning capabilities, and (4) its reasoning mechanism.
 
 
-3. CRWB RSbench service to assess recipe recommendation system
+## 3. CRWB RSbench service to assess recipe recommendation system
 
 CRWB RSbench framework for assessing recipe recommender algorithm:
 

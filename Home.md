@@ -152,7 +152,7 @@ Critical Model:
 * Similar user: do other users have same characteristics as the active user ?
 
 
-3.6 Evaluation of the recommendation function of a cooking recipe.
+### 3.6 Evaluation of the recommendation function of a cooking recipe.
 
 Assessment of the Learning process of cooking recipe and related ingredients. RSbench will  evaluate the learning process focusing on two types of target:
 
@@ -160,7 +160,7 @@ Assessment of the Learning process of cooking recipe and related ingredients. RS
 * (2)	Assessment of the preferences. RSbench assesses the user concepts and some of the concepts about ingredient  (e.g. ingredient ID, type of ingredient, nutrition goal). The attributes related to the nutrition and health characteristics of the ingredients are important in this case. To define the preferences of a user we need all of its concepts, but to infer the quality of the nutrition and health features, only the user concepts about its physical characteristics (sex, health issue or allergy or disability, etc….) are of interest.
 
 
-4. Evaluation of the learning and reasoning algorithms. 
+## 4. Evaluation of the learning and reasoning algorithms. 
 
 
 Reasoning processing include different types of inferences and it does not only impact the recommendation but it impacts the inference of other types of information such as the quality of the learning process. 

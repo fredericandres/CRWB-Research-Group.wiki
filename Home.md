@@ -8,7 +8,7 @@ Frederic Andres, Hidetsugu  Nanba
 (2)	Hiroshima City University
 
 
-Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe decision-making. 
+Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe and healthy eating decision-making. 
 
 
 

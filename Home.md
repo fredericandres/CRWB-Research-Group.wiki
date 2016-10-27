@@ -21,7 +21,8 @@ CRWB RSbench will evaluate recommendation services defined by an appropriateness
 
 ### 2.1) CRWB Cooking recipes corpus.
 The purpose is to be able to evaluate the recommendation algorithm of recipe or ingredient and the quality of the results of the recommendation often ranked by relevance and/or recipe complexity.
-Fig. 1 introduces the CRWB schema of cooking recipe and Ontology. CRWB data set is a multi-lingual corpus. CRWB metadata description is following Dublin Core and IPTC photo metadata sets.
+Fig. 1 introduces the CRWB schema of cooking recipe and CRWBvoc Ontology. CRWB data set is a multi-lingual corpus. CRWB metadata description is following Dublin Core and IPTC photo metadata sets.
+
 
 ![CRWBvoc](https://cloud.githubusercontent.com/assets/9721645/19723389/137aa722-9bb6-11e6-9ba4-25f5ea9f1c9a.png)
 ### Fig. 1: CRWB Schema and CRWBvoc Ontology

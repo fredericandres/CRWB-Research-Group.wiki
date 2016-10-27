@@ -69,10 +69,10 @@ CRWB dataset include the Users profile, behavior, food  interest.
 ### Socio-cultural aspects
 * Behavior patterns, needs, cultural behavior
 ### Economic aspect
-Vegan/Lacto-Vegetarian/Lacto-ovo vegetarian/ Flexitarian/non-vegan
-Most influential sectors Networks of friends, etc.
-Technological skills
-Cookbook classification (by color, by author's last name, by subject matter, by cookbook size, by usage, by geographic location, by publication date) or no cookbook
+### Vegan/Lacto-Vegetarian/Lacto-ovo vegetarian/ Flexitarian/non-vegan
+### Most influential sectors Networks of friends, etc.
+### Technological skills
+### Cookbook classification (by color, by author's last name, by subject matter, by cookbook size, by usage, by geographic location, by publication date) or no cookbook
 
 
 ### 2.3) Transactions:

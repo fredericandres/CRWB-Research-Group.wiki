@@ -11,8 +11,6 @@ Frederic Andres, Hidetsugu  Nanba
 Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research kenkyukai dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe and healthy eating decision-making. 
 
 
-
-
 ## 1) Goal of CRWB RSbench:
 
 The CRWB Recommendation benchmark focuses on the evaluation of the recommendation algorithms to help users in their decision making regarding cooking recipes, ingredients and health related constraints.
@@ -23,17 +21,18 @@ CRWB RSbench will evaluate recommendation services defined by an appropriateness
 
 ### 2.1) CRWB Cooking recipes corpus.
 The purpose is to be able to evaluate the recommendation algorithm of recipe or ingredient and the quality of the results of the recommendation often ranked by relevance and/or recipe complexity.
-Fig 2 introduces the CRWB schema of cooking recipe and Ontology. CRWB data set is a multi-lingual corpus. CRWB metadata description is following Dublin Core and IPTC photo metadata sets.
+Fig. 1 introduces the CRWB schema of cooking recipe and Ontology. CRWB data set is a multi-lingual corpus. CRWB metadata description is following Dublin Core and IPTC photo metadata sets.
 
 ![CRWBvoc](https://cloud.githubusercontent.com/assets/9721645/19723389/137aa722-9bb6-11e6-9ba4-25f5ea9f1c9a.png)
-Figure 2: CRWB Schema and CRWBvoc Ontology
+### Fig. 1: CRWB Schema and CRWBvoc Ontology
 
 CRWBvoc ontology provides a multi-lingual classification of ingredients and knowledge available in the CRWB cooking recipe corpus based on four dimensions: (i) the general description of each ingredient; (ii) the functional information about the ingredient (its function, etc.), (iii) the structural information about the ingredient (nutritive properties, the relationships among them, dependence, etc.) and finally, (iv) the operational information about the ingredient (how can be used, etc.). Some of this information will be learned from the web, or inferred from the CRWBvoc.  
 
-Sample of CRWB cooking recipe record 
+### Sample of CRWB cooking recipe record in Fig. 2
 
 ![Cooking Recipe Record](https://cloud.githubusercontent.com/assets/9721645/19731546/bb8d30de-9bd8-11e6-95d9-2094f3835e1b.png)
-Figure 3: one CRWB record shown in 4 languages (Japan, English, French, and Portuguese)
+
+### Fig. 2: one CRWB record shown in 4 languages (Japan, English, French, and Portuguese)
 
 It will be important to take into account subjective features (score, level of difficulty, cost, duration).
 
@@ -81,7 +80,8 @@ CRWB dataset include the Users profile, behavior, food  interest.
  We list the types of recommendation to be evaluated by CRWB RSbench
 
 ![RSbench purpose](https://cloud.githubusercontent.com/assets/9721645/19717861/a246de9e-9b9d-11e6-900a-2e5afcabfef5.png)
-Figure 2:  Taxonomy of recipe recommendation assessment by CRWB RSbench 
+
+### Figure 3:  Taxonomy of recipe recommendation assessment by CRWB RSbench 
 
 There are 4 metrics defined by CRWB RSbench to evaluate a recipe recommendation system or service: (1) its intelligent behavior, (2)  its knowledge representation, (3) its learning capabilities, and (4) its reasoning mechanism.
 
@@ -95,12 +95,12 @@ We define the main assessment target of the CRWB RSbench as follows:
 * Assessment of the reasoning mechanism to infer cooking recipe and ingredient information from the stored CRWB corpus.
 * Assessment of the criticality of a recommendation system based on the automatic inference capability of the recommendation algorithms to be evaluated.
 
-3.1 CRWB semantic knowledge model 
+### 3.1 CRWB semantic knowledge model 
 
 The main component of the CRWB RSbench is the semantic knowledge model, providing the different types of knowledge for the assessment of the cooking recipe recommendation.This knowledge focuses on the relations between users and recipes. In addition, this knowledge model will be updated because RSbench requires learning mechanisms and a reasoning mechanism to exploit this knowledge.
 CRWB knowledge is discovered, based on the transactions analysed by RSbench. This knowledge describes a behavior-based knowledge, and must be discovered using machine-learning technique in order to obtain interesting patterns. This knowledge normally represents the interests of the users. It is important to assess how this knowledge has been learned or discovered, and quality assessment.
 
-3.2 CRWB Contextual model
+### 3.2 CRWB Contextual model
 
 CRWB Contextual model describes the context where the individual is going to make the decision on cooking and ingredient choice, etc.
 
@@ -113,26 +113,26 @@ CRWB Contextual Knowledge
 * State
 * People
 
-3.3 CRWB domain model
+### 3.3 CRWB domain model
 
 this model describes the domain where the recipes will be used: home, restaurant  CRWB domain knowledge is focusing on cooking and nutrition discipline and human activities.
 
 
-3.4 CRWB Critical model
+### 3.4 CRWB Critical model
 
-Critical model is defined between the users-recipe  (ratings, critiques).
+Critical model is defined between the users-recipe  (ratings, critiques) as follows:
 
-Attribute Critical type
+Attribute Critical type:
 * Behavior patterns Unit and compound critiques
 * Trends Directional or replacement
 * Opinions Directional or replacement
 * Preferences Unit and compound critiques
 * Scoring Unit and compound critiques
 
-Table 5 CRWB Critical model
 
 
-3.5 CRBW RSbench Fuzzy Cognitive Map
+
+### 3.5 CRBW RSbench Fuzzy Cognitive Map
 
 RSbench focusses on two levels: (1) a first level containing the concepts inferred, which represent the knowledge about the critiques of the cooking recipe or ingredient, the preferences of the users, the recommendations, among other concepts.  They represent concepts linked to the recommendation evaluation process s (for example quality assessment of interesting recipes or similar recipes), but additionally, other types of concepts about information inferred about the recipes (for example, Users opinions, Recipe scoring). In general, the attributes of the critical model belong to this level, and they reduce the space of candidate recipes.
 (2) The second level represents the description of the current situation: the information about the cooking recipes and users, the context, etc. They are defined according to our models presented previously. They are grouped according to the knowledge that is represented (users, recipes, etc.). The relationship between the concepts is according to the causal relation between them. They determine the dependent relationships among the concepts. 

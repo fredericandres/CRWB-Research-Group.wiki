@@ -38,7 +38,7 @@ Figure 3: one CRWB record shown in 4 languages (Japan, English, French, and Port
 It will be important to take into account subjective features (score, level of difficulty, cost, duration).
 
 
-2.2) Users: Users profile 
+### 2.2) Users: Users profile 
 
 CRWB dataset include the Users profile, behavior, food  interest.
 

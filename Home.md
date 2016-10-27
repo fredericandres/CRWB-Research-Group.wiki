@@ -50,21 +50,21 @@ Personal data
 * Age
 * Relationship status
 
-Physical features 
+### Physical features 
 * Size
 * Weight
 * Physical defects
 User type 
 * Salaryman, Student, research, etc.
-Languages
-Food Tastes 
+### Languages
+### Food Tastes 
 * Flavors
 * Textures
-Education Level of the education: PhD, etc.
-Occupation
-Socio-cultural aspects
+### Education Level of the education: PhD, etc.
+### Occupation
+### Socio-cultural aspects
 * Behavior patterns, needs, cultural behavior
-Economic aspect
+### Economic aspect
 Vegan/Lacto-Vegetarian/Lacto-ovo vegetarian/ Flexitarian/non-vegan
 Most influential sectors Networks of friends, etc.
 Technological skills

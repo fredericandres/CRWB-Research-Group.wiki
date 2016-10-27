@@ -42,7 +42,7 @@ It will be important to take into account subjective features (score, level of d
 
 CRWB dataset include the Users profile, behavior, food  interest.
 
-Personal data
+## Personal data
 * ID
 * Name
 * Address
@@ -55,7 +55,7 @@ Personal data
 * Size
 * Weight
 * Physical defects
-User type 
+## User type 
 * Salaryman, Student, research, etc.
 
 ### Languages
@@ -63,6 +63,7 @@ User type
 ### Food Tastes 
 * Flavors
 * Textures
+
 ### Education Level of the education: PhD, etc.
 ### Occupation
 ### Socio-cultural aspects

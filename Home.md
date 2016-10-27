@@ -51,12 +51,15 @@ Personal data
 * Relationship status
 
 ### Physical features 
+
 * Size
 * Weight
 * Physical defects
 User type 
 * Salaryman, Student, research, etc.
+
 ### Languages
+
 ### Food Tastes 
 * Flavors
 * Textures

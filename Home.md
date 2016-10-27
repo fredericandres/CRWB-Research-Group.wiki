@@ -164,8 +164,7 @@ Reasoning processing include different types of inferences and it does not only 
 
 List of features to evaluate:
 
-* Validity:  RSbench evaluates if the RS gives explanations to allow users validate the recommendation. For example, ‘‘I recommend five portions of fruit and vegetables
-* due to your diabetes”. Because of your rate of cholesterol, I cannot recommend you to eat Muffins”.
+* Validity:  RSbench evaluates if the RS gives explanations to allow users validate the recommendation. For example, ‘‘I recommend five portions of fruit and vegetable due to your diabetes”. Because of your rate of cholesterol, I cannot recommend you to eat Muffins”.
 
 * Comprehension: RSbench determines whether the explanations/recommendations are based on a deep knowledge about the cooking recipe and nutrition.
 

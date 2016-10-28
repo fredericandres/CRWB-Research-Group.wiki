@@ -1,4 +1,8 @@
 # MyPoC: Personal Observation Collector for collecting dish photo as part of an ingredient discovery service.
 
+Usecase:
+
+
+https://cloud.githubusercontent.com/assets/9721645/19791900/377ce982-9d00-11e6-914a-09cb313c93f4.png
 
 Data exchange between MyPoC App and CRWB server

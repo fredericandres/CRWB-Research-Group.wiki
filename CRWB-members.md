@@ -7,6 +7,6 @@ Team:
 * Nil Salviano (Brazil)
 
 Steering Committee
-* Prof. Matthieu Cord (UPMC, France)
-* Dr. Naohito Yamaguchi (JQ, Japan)
-* Ms Eriko (Patient representative)
+* Prof. Matthieu Cord (UPMC, France)  Deep learning
+* Dr. Naohito Yamaguchi (JQ, Japan) Health quality
+* Ms Eriko (TRI-KOBE, Japan) Patient representative

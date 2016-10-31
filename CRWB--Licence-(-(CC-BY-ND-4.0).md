@@ -1,7 +1,6 @@
 Creative Commons Attribution-NoDerivatives 4.0 International License.
 
-
-https://cloud.githubusercontent.com/assets/9721645/19844111/7d917a28-9f6c-11e6-9515-8109582e154d.png
+![CC](https://cloud.githubusercontent.com/assets/9721645/19844111/7d917a28-9f6c-11e6-9515-8109582e154d.png)
 
 You are free to:
 

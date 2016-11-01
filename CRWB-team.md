@@ -1,11 +1,13 @@
 Team:
 
 * Dr. Hab Frederic Andres  (NII, Japan)
+* Anderson Carlos Ferreira Da Silva (University Paris XI,France)
 * Watanee Jearanaiwongkul  (AIT, NII)
 * Dr. Rajkumar Kannan (HBC, India)
 * Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
 * Dr. Oscar Salviano (CTI, Brazil)
 * Nil Salviano (Brazil)
+
 
 Steering Committee
 * Prof. Matthieu Cord (UPMC, France)  Deep learning

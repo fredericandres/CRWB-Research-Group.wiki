@@ -14,3 +14,12 @@ Steering Committee
 * Dr. Naohito Yamaguchi (JQ, Japan) Health quality
 * Ms Eriko (TRI-KOBE, Japan) Patient representative
 * Prof: Michael Bruckner (Naresuan University, Thailand)
+
+
+
+
+
+
+
+
+

@@ -2,7 +2,7 @@
 
 Usecase:
 
-MyPoC recognizes food from photo shot automatically using deep learning techniques, with a focus of aligning the dishes with cooking recipes. 
+MyPoC App recognizes food from photo shot automatically using deep learning techniques, with a focus of aligning the dishes with cooking recipes. 
 
 ![MyPoC](https://cloud.githubusercontent.com/assets/9721645/19791900/377ce982-9d00-11e6-914a-09cb313c93f4.png)
 

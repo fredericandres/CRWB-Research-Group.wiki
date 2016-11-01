@@ -2,7 +2,7 @@ Team:
 
 * Dr. Hab Frederic Andres  (NII, Japan)
 * Anderson Carlos Ferreira Da Silva (University Paris XI,France)
-* Watanee Jearanaiwongkul  (AIT, NII)
+* Watanee Jearanaiwongkul  (AIT,NII, Thailand)
 * Dr. Rajkumar Kannan (HBC, India)
 * Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
 * Dr. Oscar Salviano (CTI, Brazil)
@@ -13,3 +13,4 @@ Steering Committee
 * Prof. Matthieu Cord (UPMC, France)  Deep learning
 * Dr. Naohito Yamaguchi (JQ, Japan) Health quality
 * Ms Eriko (TRI-KOBE, Japan) Patient representative
+* Prof: Michael Bruckner (Naresuan University, Thailand)

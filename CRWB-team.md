@@ -2,7 +2,8 @@ Team:
 
 * Dr. Hab Frederic Andres  (NII, Japan)
 * Watanee Jearanaiwongkul  (AIT, NII)
-* Dr. Hidetsugu Nanba Nanba (Hiroshima City University, Japan)
+* Dr. Rajkumar Kannan (HBC, India)
+* Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
 * Dr. Oscar Salviano (CTI, Brazil)
 * Nil Salviano (Brazil)
 

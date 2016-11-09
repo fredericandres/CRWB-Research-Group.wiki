@@ -2,6 +2,7 @@ Team:
 
 * Dr. Hab Frederic Andres  (NII, Japan)
 * Anderson Carlos Ferreira Da Silva (University Paris XI,France)
+* Prof. Norimichi Idehara (Tama University, Japan)
 * Watanee Jearanaiwongkul  (AIT,NII, Thailand)
 * Dr. Rajkumar Kannan (HBC, India)
 * Dr. Hidetsugu Nanba (Hiroshima City University, Japan)

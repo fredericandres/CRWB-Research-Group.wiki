@@ -13,7 +13,7 @@ Team:
 Steering Committee
 * Prof. Matthieu Cord (UPMC, France)  Deep learning
 * Dr. Naohito Yamaguchi (JQ, Japan) Health quality
-* Ms Eriko (TRI-KOBE, Japan) Patient representative
+* Ms Eriko Matsumoto (TRI-KOBE, Japan) Patient representative
 * Prof Michael Bruckner (Naresuan University, Thailand)
 
 

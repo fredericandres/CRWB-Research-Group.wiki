@@ -51,7 +51,9 @@ CRWB dataset include the Users profile, behavior, food  interest.
 * Size
 * Weight
 * Physical defects
-## User type 
+
+### User type 
+
 * Salaryman, Student, research, etc.
 
 ### Languages
@@ -61,13 +63,20 @@ CRWB dataset include the Users profile, behavior, food  interest.
 * Textures
 
 ### Education Level of the education: PhD, etc.
+
 ### Occupation
+
 ### Socio-cultural aspects
 * Behavior patterns, needs, cultural behavior
+
 ### Economic aspect
+
 ### Vegan/Lacto-Vegetarian/Lacto-ovo vegetarian/ Flexitarian/non-vegan
+
 ### Most influential sectors Networks of friends, etc.
+
 ### Technological skills
+
 ### Cookbook classification (by color, by author's last name, by subject matter, by cookbook size, by usage, by geographic location, by publication date) or no cookbook
 
 

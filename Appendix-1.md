@@ -15,9 +15,10 @@ Appendix : sample of tasting terms (wikipedia source)
 <td valign="top" width="150"></td>
 </tr>
 <tr>
-<td bgcolor="#99CC00" align="right" nowrap>Acidic </td>
-<td bgcolor="#FFFFFF" valign="top" width="150">Acide</td>
-<td bgcolor="#FFFFFF" valign="top" width="200">酸性</td>
+<td valign="top" width="150">Acidic </td>
+<td valign="top" width="150">Acide</td>
+<td valign="top" width="150">酸性</td>
+<td valign="top" width="150">Acidic </td>
 </tr>
 </table> 
 * Acidic 

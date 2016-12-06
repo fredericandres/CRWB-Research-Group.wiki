@@ -3,9 +3,10 @@ Appendix : sample of tasting terms (wikipedia source)
 
 <table border="1" width="500" cellspacing="0" cellpadding="5" bordercolor="#333333">
 <tr>
-<th bgcolor="#EE0000"><font color="#FFFFFF">メニュー</font></th>
-<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">説明</font></th>
-<th bgcolor="#EE0000" width="200"><font color="#FFFFFF">豆知識</font></th>
+<th bgcolor="#EE0000"><font color="#FFFFFF">English</font></th>
+<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">French </font></th>
+<th bgcolor="#EE0000" width="200"><font color="#FFFFFF">Japanese</font></th>
+<th bgcolor="#EE0000" width="200"><font color="#FFFFFF">Thai</font></th>
 </tr>
 <tr>
 <td bgcolor="#99CC00" align="right" nowrap>カルボナーラ</td>
@@ -13,9 +14,9 @@ Appendix : sample of tasting terms (wikipedia source)
 <td bgcolor="#FFFFFF" valign="top" width="200">カルボナーラとは炭焼き職人という意味</td>
 </tr>
 <tr>
-<td bgcolor="#99CC00" align="right" nowrap>ペスカトーレ</td>
-<td bgcolor="#FFFFFF" valign="top" width="150">エビとあさりの漁師風パスタ</td>
-<td bgcolor="#FFFFFF" valign="top" width="200">ペスカトーレは漁師風という意味</td>
+<td bgcolor="#99CC00" align="right" nowrap>Acidic </td>
+<td bgcolor="#FFFFFF" valign="top" width="150">Acide</td>
+<td bgcolor="#FFFFFF" valign="top" width="200">酸性</td>
 </tr>
 </table> 
 * Acidic 

@@ -1,12 +1,12 @@
 Appendix : sample of tasting terms (wikipedia source)
 
 
-<table border="1" width="500" cellspacing="0" cellpadding="5" bordercolor="#333333">
+<table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
 <tr>
 <th bgcolor="#EE0000"><font color="#FFFFFF">English</font></th>
 <th bgcolor="#EE0000" width="150"><font color="#FFFFFF">French </font></th>
-<th bgcolor="#EE0000" width="200"><font color="#FFFFFF">Japanese</font></th>
-<th bgcolor="#EE0000" width="200"><font color="#FFFFFF">Thai</font></th>
+<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">Japanese</font></th>
+<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">Thai</font></th>
 </tr>
 <tr>
 <td bgcolor="#99CC00" align="right" nowrap>Acrid </td>

@@ -9,9 +9,10 @@ Appendix : sample of tasting terms (wikipedia source)
 <th>Thai</th>
 </tr>
 <tr>
-<td>Acrid </td>
-<td bgcolor="#FFFFFF" valign="top" width="150">Âcre</td>
-<td bgcolor="#FFFFFF" valign="top" width="200">アクリド </td>
+<td valign="top" width="150">Acrid </td>
+<td valign="top" width="150">Âcre</td>
+<td valign="top" width="150">アクリド </td>
+<td valign="top" width="150"></td>
 </tr>
 <tr>
 <td bgcolor="#99CC00" align="right" nowrap>Acidic </td>

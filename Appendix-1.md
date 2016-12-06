@@ -9,9 +9,9 @@ Appendix : sample of tasting terms (wikipedia source)
 <th bgcolor="#EE0000" width="200"><font color="#FFFFFF">Thai</font></th>
 </tr>
 <tr>
-<td bgcolor="#99CC00" align="right" nowrap>カルボナーラ</td>
-<td bgcolor="#FFFFFF" valign="top" width="150">玉子とベーコンとクリームソースのパスタ</td>
-<td bgcolor="#FFFFFF" valign="top" width="200">カルボナーラとは炭焼き職人という意味</td>
+<td bgcolor="#99CC00" align="right" nowrap>Acrid </td>
+<td bgcolor="#FFFFFF" valign="top" width="150">Âcre</td>
+<td bgcolor="#FFFFFF" valign="top" width="200">アクリド </td>
 </tr>
 <tr>
 <td bgcolor="#99CC00" align="right" nowrap>Acidic </td>

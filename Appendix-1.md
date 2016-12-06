@@ -3,13 +3,13 @@ Appendix : sample of tasting terms (wikipedia source)
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
 <tr>
-<th bgcolor="#EE0000"><font color="#FFFFFF">English</font></th>
-<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">French </font></th>
-<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">Japanese</font></th>
-<th bgcolor="#EE0000" width="150"><font color="#FFFFFF">Thai</font></th>
+<th>English</th>
+<th> French</th>
+<th>Japanese</th>
+<th>Thai</th>
 </tr>
 <tr>
-<td bgcolor="#99CC00" align="right" nowrap>Acrid </td>
+<td>Acrid </td>
 <td bgcolor="#FFFFFF" valign="top" width="150">Âcre</td>
 <td bgcolor="#FFFFFF" valign="top" width="200">アクリド </td>
 </tr>

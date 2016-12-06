@@ -5,7 +5,7 @@ Appendix : sample of tasting terms (wikipedia source)
 <th bgcolor="#EE0000" width="150"><font color="#FFFFFF">説明</font></th>
 <th bgcolor="#EE0000" width="200"><font color="#FFFFFF">豆知識</font></th>
 </tr>
-<tr>
+</table>
 * Acidic 
 * Acrid 
 * Aged 

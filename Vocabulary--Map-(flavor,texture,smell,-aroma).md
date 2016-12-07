@@ -6,7 +6,7 @@ French terminology:
 
 * Quelle texture ?
 
-https://cloud.githubusercontent.com/assets/9721645/20955600/d2a96fec-bc87-11e6-86d2-6c81c20e94fc.jpeg
+![texture](https://cloud.githubusercontent.com/assets/9721645/20955600/d2a96fec-bc87-11e6-86d2-6c81c20e94fc.jpeg)
 
 * Quelle odeur ?
 

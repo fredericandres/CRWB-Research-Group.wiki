@@ -28,120 +28,358 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 </tr>
 </table> 
 
+* Acidic 
+Acide
+酸性
 * Acrid 
+Âcre
+アクリド 
 * Aged 
-* Bitter
-* Bittersweet
-* Bland 
-* Burnt 
-* Buttery 
-* Chalky 
-* Cheesy
-* Chewy 
-* Chocolaty
-* Citrusy
-* Cool 
-* Creamy 
-* Crispy 
-* Crumbly 
-* Crunchy 
-* Crusty 
-* Doughy 
-* Dry 
-* Earthy 
-* Eggy 
-* Fatty 
-* Fermented 
-* Fiery Fishy 
-* Fizzy Flakey 
-* Flat 
-* Flavorful 
-* Fresh 
-* Fried 
-* Fruity 
-* Full-bodied 
-* Gamey 
-* Garlicky 
-* Gelatinous 
-* Gingery 
-* Glazed 
-* Grainy 
-* Greasy 
-* Gooey 
-* Gritty 
-* Harsh 
-* Hearty 
-* Heavy 
-* Herbal 
-* Hot 
-* Icy 
-* Infused 
-* Juicy 
-* Lean 
-* Light 
-* Lemony
-* Malty 
-* Mashed 
-* Meaty 
-* Mellow 
-* Mild
-* Minty 
-* Moist 
-* Mushy 
-* Nutty 
-* Oily 
-* Oniony 
-* Overripe 
-* Pasty 
-* Peppery 
-* Pickled
-* Plain 
-* Powdery 
-* Raw 
-* Refreshing 
-* Rich 
-* Ripe 
-* Roasted 
-* Robust 
-* Rubbery 
-* Runny 
-* Salty
-* Sautéed 
-* Savory 
-* Seared 
-* Seasoned 
-* Sharp 
-* Silky 
-* Slimy 
-* Smokey 
-* Smothered 
-* Smooth 
-* Soggy 
-* Soupy 
-* Sour 
-* Spicy 
-* Spongy 
-* Sticky 
-* Stale 
-* Stringy 
-* Strong 
-* Sugary or sweet Sweet-and-sour 
-* Syrupy 
-* Tangy 
-* Tart 
-* Tasteless
-* Tender 
-* Toasted 
-* Tough 
-* Unflavored 
-* Unseasoned 
-* Velvety 
-* Vinegary Watery 
-* Whipped 
-* Woody 
-* Yeasty 
+vieilli    
+高齢者
+Bitter
+amer
+苦い
+Bittersweet
+doux-amer  
+ほろ苦い
+Bland 
+fade    
+ブランド
+Burnt 
+brûlé     
+燃え尽きる
+Buttery 
+de beurre    
+バタフライ
+Chalky 
+crayeux        
+白亜
+Cheesy
+ringard       
+チーズ
+Chewy 
+mousseux        
+ チューイー
+Chocolaty
+chocolat     
+ショコラティ
+Citrusy
+parfum d'agrumes
+シトラス
+Cool 
+cool         
+クール
+Creamy 
+crémeux  
+クリーミー
+Crispy 
+croustillant        
+クリスピー
+Crumbly 
+friable       
+もろい        
+Crunchy 
+croquant        
+カリカリ
+Crusty 
+croustillant 
+焼けた
+Doughy 
+pâte   
+こね粉
+Dry 
+Sec
+ドライ    
+Earthy 
+terreux        
+アースィー
+Eggy 
+saveur d'œuf      
+卵のよう
+Fatty 
+ gras            
+発酵した
+Fermented 
+fermenté 
+ ほろ苦発酵した
+Fiery Fishy 
+goût de poisson.
+魚のようなので、火である
+Fizzy Flakey 
+Fizz Flakey
+フィジーフレーク
+Flat 
+Plat
+平らな
+Flavorful 
+Savoureux
+風味豊かな
+Fresh 
+Frais
+新鮮な
+Fried 
+Frit
+揚げた
+Fruity 
+Fruité
+フルーティー
+Full-bodied 
+Cores
+フルボディ
+Gamey 
+Gamey
+におう
+Garlicky 
+aillé  
+ガリッキー
+Gelatinous 
+gélatineux
+ゼラチン
+Gingery 
+gout de gingembre
+ギンギリ
+Glazed 
+ Vitré
+艶をかけた
+Grainy 
+Granuleux/granuleuse
+粒状
+Greasy 
+ Graisseux
+グリーシー
+Gooey 
+Gluant/e
+グーイー
+Gritty 
+Graveleux
+グリット
+Harsh 
+Dur/Dure
+厳しい
+Hearty 
+Copieux
+ハーティー
+Heavy 
+Lourd
+ ヘビー
+Herbal 
+à base de plantes
+植物誌
+Hot 
+Chaud
+ホット
+Icy 
+ Glacé
+氷のように
+Infused 
+ Infusé
+煎じられた
+Juicy 
+ Juteux
+ジューシー
+Lean 
+Maigre
+リーン
+Light 
+Lumière
+光
+Lifeless
+Sans vie
+
+Lemony
+Citronné
+レモニー 
+Malty 
+Mauvais
+麦芽
+Mashed 
+En purée
+マッシュド
+Meaty 
+De viande
+充実している
+Mellow 
+Moelleux
+メロウ
+Mild
+Doux
+マイルド
+Minty 
+mentholé
+ミンティ
+Moist 
+Humide
+モイスト
+Mushy 
+Détrempé
+ムシー
+Nutty 
+Noisette
+ナッティ  
+Oily 
+Huileux
+油性
+Oniony 
+gout d’onion
+オニオン
+Overripe 
+trop mûr
+オーバーライド
+Pasty 
+Pâteux
+ペースト
+Peppery 
+Poivré
+ピーマン
+Pickled
+Marinés
+ 漬け物
+Plain 
+Pur
+プレーン  
+Powdery 
+Poudreux
+パウダリー
+Raw 
+Brut
+生
+Refreshing 
+rafraîchissant
+リフレッシュ
+Rich 
+Riches
+リッチ
+Ripe 
+Mûr
+熟した
+Roasted 
+ Rôti
+ロースト
+Robust 
+Robuste
+ロバスト
+Rubbery 
+caoutchouteux
+ラバーディ
+Runny 
+Coulant
+ランニー
+Salty
+Salé
+塩辛い
+Sautéed 
+Sauté
+ソテーされる
+Savory 
+Sarriette
+味付け  
+Seared 
+Brûlé
+擦られた
+Seasoned 
+chevronné
+味付け
+Sharp 
+Pointu
+シャープ
+Silky 
+Soyeux
+シルキー
+Slimy 
+Visqueux
+ぬるぬる
+Smokey 
+Fume
+ スモーキー
+Smothered 
+Etouffé
+ スモーテッド
+Smooth 
+Lisse
+スムース
+Soggy 
+détrempé   
+ 濁った
+Soupy 
+épaisse et trouble
+
+スープイ
+Sour
+Acide
+サワー
+Spicy 
+Epicé
+スパイシー
+Spongy 
+Spongieux/spongieuse
+スポンジ
+Sticky 
+Gluant/gluante
+付箋
+Stale 
+Vicié
+ 失礼
+Stringy 
+Filandreux/filandreuse
+ぎざぎざ
+Strong 
+Fort/forte
+強い
+Sugary or sweet Sweet-and-sour 
+Sucré ou sucré et aigre
+甘いまたは甘い甘いとサワークル
+Syrupy 
+Boisé
+ シロップ
+Tangy 
+Epatant/epatante
+タンギー
+Tart 
+Tarte
+タルト
+Tasteless
+Insipide
+ 無味
+Tender 
+Tender
+入札
+Toasted 
+Grillé
+トースト
+Tough 
+Dure
+タフ
+Unflavored 
+sans saveur
+着心地の悪い
+Unseasoned 
+non assaisonné
+未熟
+Velvety 
+Velouté
+ベルベット
+Vinegary 
+acidulé 
+酸っぱい
+Watery
+Aqueux
+水っぽい
+Whipped 
+Fouetté
+ホイップ
+Woody 
+Boisé
+ウッディー
+Yeasty 
+Ecumeux
+イースト
 * Zesty 
+Piquant/piquante
+ゼスティ
 * Zingy
+ piquant et vif
+ジンジ
 
 Annex 2 
 

@@ -51,8 +51,7 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Herbal à base de plantes 植物誌
 * Hot Chaud ホット
 * Icy Glacé 氷のように
-* Infused Infusé
-* 煎じられた
+* Infused Infusé 煎じられた
 * Juicy Juteux ジューシー
 * Lean Maigre リーン
 * Light Lumière 光
@@ -110,39 +109,17 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Tasteless Insipide 無味
 * Tender Tendre 入札
 * Toasted Grillé トースト
-* Tough 
-Dure
-タフ
-* Unflavored 
-sans saveur
-着心地の悪い
-* Unseasoned 
-non assaisonné
-未熟
-* Velvety 
-Velouté
-ベルベット
-* Vinegary 
-acidulé 
-酸っぱい
-* Watery
-Aqueux
-水っぽい
-* Whipped 
-Fouetté
-ホイップ
-* Woody 
-Boisé
-ウッディー
-* Yeasty 
-Ecumeux
-イースト
-* Zesty 
-Piquant/piquante
-ゼスティ
-* Zingy
- piquant et vif
-ジンジ
+* Tough Dure タフ
+* Unflavored sans saveur 着心地の悪い
+* Unseasoned non assaisonné 未熟
+* Velvety Velouté ベルベット
+* Vinegary acidulé 酸っぱい
+* Watery Aqueux 水っぽい
+* Whipped Fouetté ホイップ
+* Woody Boisé ウッディー
+* Yeasty Ecumeux イースト
+* Zesty Piquant/piquante ゼスティ
+* Zingy piquant et vif ジンジ
 
 Annex 2 
 

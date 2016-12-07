@@ -7,6 +7,7 @@ Team:
 * Dr. Rajkumar Kannan (HBC, India)
 * Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
 * Dr. Oscar Salviano (CTI, Brazil)
+* Nicole Andres (France)
 * Nil Salviano (Brazil)
 
 

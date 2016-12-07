@@ -31,150 +31,56 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Fiery Fishy  goût de poisson. 魚のようなので、火である
 * Fizzy Flakey  Fizz Flakey フィジーフレーク
 * Flat Plat 平らな
-* Flavorful 
-Savoureux
-風味豊かな
-*　Fresh 
-Frais
-新鮮な
-*　Fried 
-Frit
-揚げた
-*　Fruity 
-Fruité
-フルーティー
-*　Full-bodied 
-Cores
-フルボディ
-*　Gamey 
-Gamey
-におう
-*　Garlicky 
-aillé  
-ガリッキー
-*　Gelatinous 
-gélatineux
-ゼラチン
-*　Gingery 
-gout de gingembre
-ギンギリ
-*　Glazed 
- Vitré
-艶をかけた
-*　Grainy 
-Granuleux/granuleuse
-粒状
-*　Greasy 
- Graisseux
-グリーシー
-*　Gooey 
-Gluant/e
-グーイー
-*　Gritty 
-Graveleux
-グリット
-*　Harsh 
-Dur/Dure
-厳しい
-*　Hearty 
-Copieux
-ハーティー
-*　Heavy 
-Lourd
- ヘビー
-*　Herbal 
-à base de plantes
-植物誌
-*　Hot 
-Chaud
-ホット
-*　Icy 
- Glacé
-氷のように
-*　Infused 
- Infusé
-煎じられた
-*　Juicy 
- Juteux
-ジューシー
-*　Lean 
-Maigre
-リーン
-*　Light 
-Lumière
-光
-*　Lifeless
-Sans vie
-*　Lemony
-Citronné
-レモニー 
-*　Malty 
-Mauvais
-麦芽
-*　Mashed 
-En purée
-マッシュド
-*　Meaty 
-De viande
-充実している
-*　Mellow 
-Moelleux
-メロウ
-*　Mild
-Doux
-マイルド
-*　Minty 
-mentholé
-ミンティ
-*　Moist 
-Humide
-モイスト
-*　Mushy 
-Détrempé
-ムシー
-*　Nutty 
-Noisette
-ナッティ  
-*　Oily 
-Huileux
-油性
-*　Oniony 
-gout d’onion
-オニオン
-*　Overripe 
-trop mûr
-オーバーライド
-*　Pasty 
-Pâteux
-ペースト
-*　Peppery 
-Poivré
-ピーマン
-*　Pickled
-Marinés
- 漬け物
-*　Plain 
-Pur
-プレーン  
-*　Powdery 
-Poudreux
-パウダリー
-*　Raw 
-Brut
-生
-*　Refreshing 
-rafraîchissant
-リフレッシュ
-*　Rich 
-Riches
-リッチ
-*　Ripe 
-Mûr
-熟した
-*　Roasted 
- Rôti
-ロースト
-*　Robust 
+* Flavorful Savoureux 風味豊かな
+*　Fresh  Frais 新鮮な
+* Fried Frit 揚げた
+* Fruity Fruité フルーティー
+* Full-bodied Cores フルボディ
+* Gamey  Gamey におう
+* Garlicky aillé  ガリッキー
+* Gelatinous gélatineux ゼラチン
+* Gingery gout de gingembre ギンギリ
+* Glazed Vitré 艶をかけた
+* Grainy Granuleux/granuleuse 粒状
+* Greasy Graisseux グリーシー
+* Gooey Gluant/e グーイー
+* Gritty Graveleux グリット
+* Harsh Dur/Dure 厳しい
+* Hearty Copieux ハーティー
+* Heavy Lourd ヘビー
+* Herbal à base de plantes 植物誌
+* Hot Chaud ホット
+* Icy Glacé 氷のように
+* Infused Infusé
+* 煎じられた
+* Juicy Juteux ジューシー
+* Lean Maigre リーン
+* Light Lumière 光
+* Lifeless Sans vie
+* Lemony Citronné レモニー 
+* Malty Mauvais 麦芽
+* Mashed En purée マッシュド
+* Meaty De viande 充実している
+* Mellow Moelleux メロウ
+* Mild Doux マイルド
+* Minty mentholé ミンティ
+* Moist Humide モイスト
+* Mushy Détrempé ムシー
+* Nutty Noisette ナッティ  
+* Oily Huileux 油性
+* Oniony gout d’onion オニオン
+* Overripe trop mûr オーバーライド
+* Pasty Pâteux ペースト
+* Peppery Poivré ピーマン
+* Pickled Marinés 漬け物
+* Plain Pur プレーン
+* Powdery Poudreux パウダリー
+* Raw Brut 生
+* Refreshing rafraîchissant リフレッシュ
+* Rich Riches リッチ
+* Ripe Mûr 熟した
+* Roasted Rôti ロースト
+* Robust 
 Robuste
 ロバスト
 *　Rubbery 

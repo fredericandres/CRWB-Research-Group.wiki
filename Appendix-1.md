@@ -7,9 +7,7 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Acrid  Âcre アクリド 
 * Aged vieilli 高齢者
 * Bitter amer 苦い
-*　Bittersweet
-doux-amer  
-ほろ苦い
+* Bittersweet doux-amer ほろ苦い
 *　Bland 
 fade    
 ブランド

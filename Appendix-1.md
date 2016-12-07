@@ -32,7 +32,7 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Fizzy Flakey  Fizz Flakey フィジーフレーク
 * Flat Plat 平らな
 * Flavorful Savoureux 風味豊かな
-*　Fresh  Frais 新鮮な
+* Fresh  Frais 新鮮な
 * Fried Frit 揚げた
 * Fruity Fruité フルーティー
 * Full-bodied Cores フルボディ
@@ -85,19 +85,19 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Runny Coulant ランニー
 * Salty Salé 塩辛い
 * Sautéed Sauté ソテーされる
-*　Savory Sarriette 味付け  
-*　Seared Brûlé 擦られた
-*　Seasoned chevronné 味付け
-*　Sharp Pointu シャープ
-*  Silky Soyeux シルキー
-*　Slimy Visqueux ぬるぬる
-*　Smokey Fume スモーキー
-*　Smothered Etouffé スモーテッド
-*　Smooth Lisse スムース
-*　Soggy détrempé 濁った
-*　Soupy épaisse et trouble スープイ
-*　Sour Acide サワー
-*　Spicy Epicé スパイシー
+* Savory Sarriette 味付け  
+* Seared Brûlé 擦られた
+* Seasoned chevronné 味付け
+* Sharp Pointu シャープ
+* Silky Soyeux シルキー
+* Slimy Visqueux ぬるぬる
+* Smokey Fume スモーキー
+* Smothered Etouffé スモーテッド
+* Smooth Lisse スムース
+* Soggy détrempé 濁った
+* Soupy épaisse et trouble スープイ
+* Sour Acide サワー
+* Spicy Epicé スパイシー
 * Spongy Spongieux/spongieuse スポンジ
 * Sticky Gluant/gluante 付箋
 * Stale Vicié 失礼

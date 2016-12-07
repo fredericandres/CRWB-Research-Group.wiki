@@ -16,52 +16,22 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Chewy mousseux チューイー
 * Chocolaty chocolat ショコラティ
 * Citrusy parfum d'agrumes シトラス
-*　Cool 
-cool         
-クール
-*　Creamy 
-crémeux  
-クリーミー
-*　Crispy 
-croustillant        
-クリスピー
-*　Crumbly 
-friable       
-もろい        
-*　Crunchy 
-croquant        
-カリカリ
-*　Crusty 
-croustillant 
-焼けた
-*　Doughy 
-pâte   
-こね粉
-*　Dry 
-Sec
-ドライ    
-*　Earthy 
-terreux        
-アースィー
-*　Eggy 
-saveur d'œuf      
-卵のよう
-*　Fatty 
- gras            
-発酵した
-*　Fermented 
-fermenté 
- ほろ苦発酵した
-*　Fiery Fishy 
-goût de poisson.
-魚のようなので、火である
-*　Fizzy Flakey 
-Fizz Flakey
-フィジーフレーク
-*　Flat 
-Plat
-平らな
-*　Flavorful 
+*　Cool cool クール
+* Creamy crémeux クリーミー
+* Crispy croustillant クリスピー
+* Crumbly friable もろい
+* Crunchy croquant カリカリ
+* Crusty croustillant 焼けた
+* Doughy pâte こね粉
+* Dry Sec ドライ
+* Earthy terreux アースィー
+* Eggy saveur d'œuf 卵のよう
+* Fatty gras 発酵した
+* Fermented fermenté  ほろ苦発酵した
+* Fiery Fishy  goût de poisson. 魚のようなので、火である
+* Fizzy Flakey  Fizz Flakey フィジーフレーク
+* Flat Plat 平らな
+* Flavorful 
 Savoureux
 風味豊かな
 *　Fresh 

@@ -10,4 +10,5 @@ French terminology:
 
 * Quelle odeur ?
 
+![odeur](https://cloud.githubusercontent.com/assets/9721645/20959505/a5eeef1a-bc9e-11e6-960e-4a81ce266cb2.jpeg)
 * Quel arome ?

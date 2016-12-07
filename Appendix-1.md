@@ -1,6 +1,5 @@
-Appendix : sample of tasting terms (crowsourcing)
+Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing)
 
-![saveur](https://cloud.githubusercontent.com/assets/9721645/20947217/8ac65518-bc51-11e6-934e-976760c81dfe.jpeg)
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
 <tr>

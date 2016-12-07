@@ -8,30 +8,14 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Aged vieilli 高齢者
 * Bitter amer 苦い
 * Bittersweet doux-amer ほろ苦い
-*　Bland 
-fade    
-ブランド
-*　Burnt 
-brûlé     
-燃え尽きる
-*　Buttery 
-de beurre    
-バタフライ
-*　Chalky 
-crayeux        
-白亜
-*　Cheesy
-ringard       
-チーズ
-*　Chewy 
-mousseux        
- チューイー
-*　Chocolaty
-chocolat     
-ショコラティ
-*　Citrusy
-parfum d'agrumes
-シトラス
+* Bland fade ブランド
+* Burnt brûlé 燃え尽きる
+* Buttery de beurre バタフライ
+* Chalky crayeux 白亜
+* Cheesy ringard チーズ
+* Chewy mousseux チューイー
+* Chocolaty chocolat ショコラティ
+* Citrusy parfum d'agrumes シトラス
 *　Cool 
 cool         
 クール

@@ -80,60 +80,24 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Rich Riches リッチ
 * Ripe Mûr 熟した
 * Roasted Rôti ロースト
-* Robust 
-Robuste
-ロバスト
-*　Rubbery 
-caoutchouteux
-ラバーディ
-*　Runny 
-Coulant
-ランニー
-*　Salty
-Salé
-塩辛い
-*　Sautéed 
-Sauté
-ソテーされる
-*　Savory 
-Sarriette
-味付け  
-*　Seared 
-Brûlé
-擦られた
-*　Seasoned 
-chevronné
-味付け
-*　Sharp 
-Pointu
-シャープ
-*　Silky 
-Soyeux
-シルキー
-*　Slimy 
-Visqueux
-ぬるぬる
-*　Smokey 
-Fume
- スモーキー
-*　Smothered 
-Etouffé
- スモーテッド
-*　Smooth 
-Lisse
-スムース
-*　Soggy 
-détrempé   
- 濁った
-*　Soupy 
-épaisse et trouble
-スープイ
-*　Sour
-Acide
-サワー
-*　Spicy 
-Epicé
-スパイシー
+*  Robust Robuste ロバスト
+*  Rubbery caoutchouteux ラバーディ
+*　Runny Coulant ランニー
+*　Salty Salé 塩辛い
+*　Sautéed Sauté ソテーされる
+*　Savory Sarriette 味付け  
+*　Seared Brûlé 擦られた
+*　Seasoned chevronné 味付け
+*　Sharp Pointu シャープ
+*  Silky Soyeux シルキー
+*　Slimy Visqueux ぬるぬる
+*　Smokey Fume スモーキー
+*　Smothered Etouffé スモーテッド
+*　Smooth Lisse スムース
+*　Soggy détrempé 濁った
+*　Soupy épaisse et trouble スープイ
+*　Sour Acide サワー
+*　Spicy Epicé スパイシー
 * Spongy Spongieux/spongieuse スポンジ
 * Sticky Gluant/gluante 付箋
 * Stale Vicié 失礼

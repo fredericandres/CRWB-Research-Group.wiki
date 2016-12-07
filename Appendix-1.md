@@ -2,31 +2,6 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
-<tr>
-<th>English</th>
-<th> French</th>
-<th>Japanese</th>
-<th>Thai</th>
-</tr>
-<tr>
-<td valign="top" width="150">Acrid </td>
-<td valign="top" width="150">Âcre</td>
-<td valign="top" width="150">アクリド </td>
-<td valign="top" width="150"></td>
-</tr>
-<tr>
-<td valign="top" width="150">Acidic </td>
-<td valign="top" width="150">Acide</td>
-<td valign="top" width="150">酸性</td>
-<td valign="top" width="150"></td>
-</tr>
-<tr>
-<td valign="top" width="150">Acrid  </td>
-<td valign="top" width="150">Âcre</td>
-<td valign="top" width="150">アクリド </td>
-<td valign="top" width="150"></td>
-</tr>
-</table> 
 
 * Acidic 
 Acide
@@ -37,341 +12,339 @@ Acide
 * Aged 
 vieilli    
 高齢者
-Bitter
+* Bitter
 amer
 苦い
-Bittersweet
+*　Bittersweet
 doux-amer  
 ほろ苦い
-Bland 
+*　Bland 
 fade    
 ブランド
-Burnt 
+*　Burnt 
 brûlé     
 燃え尽きる
-Buttery 
+*　Buttery 
 de beurre    
 バタフライ
-Chalky 
+*　Chalky 
 crayeux        
 白亜
-Cheesy
+*　Cheesy
 ringard       
 チーズ
-Chewy 
+*　Chewy 
 mousseux        
  チューイー
-Chocolaty
+*　Chocolaty
 chocolat     
 ショコラティ
-Citrusy
+*　Citrusy
 parfum d'agrumes
 シトラス
-Cool 
+*　Cool 
 cool         
 クール
-Creamy 
+*　Creamy 
 crémeux  
 クリーミー
-Crispy 
+*　Crispy 
 croustillant        
 クリスピー
-Crumbly 
+*　Crumbly 
 friable       
 もろい        
-Crunchy 
+*　Crunchy 
 croquant        
 カリカリ
-Crusty 
+*　Crusty 
 croustillant 
 焼けた
-Doughy 
+*　Doughy 
 pâte   
 こね粉
-Dry 
+*　Dry 
 Sec
 ドライ    
-Earthy 
+*　Earthy 
 terreux        
 アースィー
-Eggy 
+*　Eggy 
 saveur d'œuf      
 卵のよう
-Fatty 
+*　Fatty 
  gras            
 発酵した
-Fermented 
+*　Fermented 
 fermenté 
  ほろ苦発酵した
-Fiery Fishy 
+*　Fiery Fishy 
 goût de poisson.
 魚のようなので、火である
-Fizzy Flakey 
+*　Fizzy Flakey 
 Fizz Flakey
 フィジーフレーク
-Flat 
+*　Flat 
 Plat
 平らな
-Flavorful 
+*　Flavorful 
 Savoureux
 風味豊かな
-Fresh 
+*　Fresh 
 Frais
 新鮮な
-Fried 
+*　Fried 
 Frit
 揚げた
-Fruity 
+*　Fruity 
 Fruité
 フルーティー
-Full-bodied 
+*　Full-bodied 
 Cores
 フルボディ
-Gamey 
+*　Gamey 
 Gamey
 におう
-Garlicky 
+*　Garlicky 
 aillé  
 ガリッキー
-Gelatinous 
+*　Gelatinous 
 gélatineux
 ゼラチン
-Gingery 
+*　Gingery 
 gout de gingembre
 ギンギリ
-Glazed 
+*　Glazed 
  Vitré
 艶をかけた
-Grainy 
+*　Grainy 
 Granuleux/granuleuse
 粒状
-Greasy 
+*　Greasy 
  Graisseux
 グリーシー
-Gooey 
+*　Gooey 
 Gluant/e
 グーイー
-Gritty 
+*　Gritty 
 Graveleux
 グリット
-Harsh 
+*　Harsh 
 Dur/Dure
 厳しい
-Hearty 
+*　Hearty 
 Copieux
 ハーティー
-Heavy 
+*　Heavy 
 Lourd
  ヘビー
-Herbal 
+*　Herbal 
 à base de plantes
 植物誌
-Hot 
+*　Hot 
 Chaud
 ホット
-Icy 
+*　Icy 
  Glacé
 氷のように
-Infused 
+*　Infused 
  Infusé
 煎じられた
-Juicy 
+*　Juicy 
  Juteux
 ジューシー
-Lean 
+*　Lean 
 Maigre
 リーン
-Light 
+*　Light 
 Lumière
 光
-Lifeless
+*　Lifeless
 Sans vie
-
-Lemony
+*　Lemony
 Citronné
 レモニー 
-Malty 
+*　Malty 
 Mauvais
 麦芽
-Mashed 
+*　Mashed 
 En purée
 マッシュド
-Meaty 
+*　Meaty 
 De viande
 充実している
-Mellow 
+*　Mellow 
 Moelleux
 メロウ
-Mild
+*　Mild
 Doux
 マイルド
-Minty 
+*　Minty 
 mentholé
 ミンティ
-Moist 
+*　Moist 
 Humide
 モイスト
-Mushy 
+*　Mushy 
 Détrempé
 ムシー
-Nutty 
+*　Nutty 
 Noisette
 ナッティ  
-Oily 
+*　Oily 
 Huileux
 油性
-Oniony 
+*　Oniony 
 gout d’onion
 オニオン
-Overripe 
+*　Overripe 
 trop mûr
 オーバーライド
-Pasty 
+*　Pasty 
 Pâteux
 ペースト
-Peppery 
+*　Peppery 
 Poivré
 ピーマン
-Pickled
+*　Pickled
 Marinés
  漬け物
-Plain 
+*　Plain 
 Pur
 プレーン  
-Powdery 
+*　Powdery 
 Poudreux
 パウダリー
-Raw 
+*　Raw 
 Brut
 生
-Refreshing 
+*　Refreshing 
 rafraîchissant
 リフレッシュ
-Rich 
+*　Rich 
 Riches
 リッチ
-Ripe 
+*　Ripe 
 Mûr
 熟した
-Roasted 
+*　Roasted 
  Rôti
 ロースト
-Robust 
+*　Robust 
 Robuste
 ロバスト
-Rubbery 
+*　Rubbery 
 caoutchouteux
 ラバーディ
-Runny 
+*　Runny 
 Coulant
 ランニー
-Salty
+*　Salty
 Salé
 塩辛い
-Sautéed 
+*　Sautéed 
 Sauté
 ソテーされる
-Savory 
+*　Savory 
 Sarriette
 味付け  
-Seared 
+*　Seared 
 Brûlé
 擦られた
-Seasoned 
+*　Seasoned 
 chevronné
 味付け
-Sharp 
+*　Sharp 
 Pointu
 シャープ
-Silky 
+*　Silky 
 Soyeux
 シルキー
-Slimy 
+*　Slimy 
 Visqueux
 ぬるぬる
-Smokey 
+*　Smokey 
 Fume
  スモーキー
-Smothered 
+*　Smothered 
 Etouffé
  スモーテッド
-Smooth 
+*　Smooth 
 Lisse
 スムース
-Soggy 
+*　Soggy 
 détrempé   
  濁った
-Soupy 
+*　Soupy 
 épaisse et trouble
-
 スープイ
-Sour
+*　Sour
 Acide
 サワー
-Spicy 
+*　Spicy 
 Epicé
 スパイシー
-Spongy 
+*　Spongy 
 Spongieux/spongieuse
 スポンジ
-Sticky 
+*　Sticky 
 Gluant/gluante
 付箋
-Stale 
+*　Stale 
 Vicié
  失礼
-Stringy 
+*　Stringy 
 Filandreux/filandreuse
 ぎざぎざ
-Strong 
+*　Strong 
 Fort/forte
 強い
-Sugary or sweet Sweet-and-sour 
+*　Sugary or sweet Sweet-and-sour 
 Sucré ou sucré et aigre
 甘いまたは甘い甘いとサワークル
-Syrupy 
+*　Syrupy 
 Boisé
  シロップ
-Tangy 
+*　Tangy 
 Epatant/epatante
 タンギー
-Tart 
+*　Tart 
 Tarte
 タルト
-Tasteless
+*　Tasteless
 Insipide
  無味
-Tender 
-Tender
+*　Tender 
+Tendre
 入札
-Toasted 
+* Toasted 
 Grillé
 トースト
-Tough 
+* Tough 
 Dure
 タフ
-Unflavored 
+* Unflavored 
 sans saveur
 着心地の悪い
-Unseasoned 
+* Unseasoned 
 non assaisonné
 未熟
-Velvety 
+* Velvety 
 Velouté
 ベルベット
-Vinegary 
+* Vinegary 
 acidulé 
 酸っぱい
-Watery
+* Watery
 Aqueux
 水っぽい
-Whipped 
+* Whipped 
 Fouetté
 ホイップ
-Woody 
+* Woody 
 Boisé
 ウッディー
-Yeasty 
+* Yeasty 
 Ecumeux
 イースト
 * Zesty 

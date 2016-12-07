@@ -3,18 +3,10 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
 
-* Acidic 
-Acide
-酸性
-* Acrid 
-Âcre
-アクリド 
-* Aged 
-vieilli    
-高齢者
-* Bitter
-amer
-苦い
+* Acidic acide 酸性
+* Acrid  Âcre アクリド 
+* Aged vieilli 高齢者
+* Bitter amer 苦い
 *　Bittersweet
 doux-amer  
 ほろ苦い

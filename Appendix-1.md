@@ -21,8 +21,14 @@ Appendix : sample of tasting terms (crowsourcing)
 <td valign="top" width="150">酸性</td>
 <td valign="top" width="150"></td>
 </tr>
+<tr>
+<td valign="top" width="150">Acrid  </td>
+<td valign="top" width="150">Âcre</td>
+<td valign="top" width="150">アクリド </td>
+<td valign="top" width="150"></td>
+</tr>
 </table> 
-* Acidic 
+
 * Acrid 
 * Aged 
 * Bitter

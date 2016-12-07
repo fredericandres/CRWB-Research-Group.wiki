@@ -80,11 +80,11 @@ Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing
 * Rich Riches リッチ
 * Ripe Mûr 熟した
 * Roasted Rôti ロースト
-*  Robust Robuste ロバスト
-*  Rubbery caoutchouteux ラバーディ
-*　Runny Coulant ランニー
-*　Salty Salé 塩辛い
-*　Sautéed Sauté ソテーされる
+* Robust Robuste ロバスト
+* Rubbery caoutchouteux ラバーディ
+* Runny Coulant ランニー
+* Salty Salé 塩辛い
+* Sautéed Sauté ソテーされる
 *　Savory Sarriette 味付け  
 *　Seared Brûlé 擦られた
 *　Seasoned chevronné 味付け

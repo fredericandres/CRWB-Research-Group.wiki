@@ -134,42 +134,18 @@ Acide
 *　Spicy 
 Epicé
 スパイシー
-*　Spongy 
-Spongieux/spongieuse
-スポンジ
-*　Sticky 
-Gluant/gluante
-付箋
-*　Stale 
-Vicié
- 失礼
-*　Stringy 
-Filandreux/filandreuse
-ぎざぎざ
-*　Strong 
-Fort/forte
-強い
-*　Sugary or sweet Sweet-and-sour 
-Sucré ou sucré et aigre
-甘いまたは甘い甘いとサワークル
-*　Syrupy 
-Boisé
- シロップ
-*　Tangy 
-Epatant/epatante
-タンギー
-*　Tart 
-Tarte
-タルト
-*　Tasteless
-Insipide
- 無味
-*　Tender 
-Tendre
-入札
-* Toasted 
-Grillé
-トースト
+* Spongy Spongieux/spongieuse スポンジ
+* Sticky Gluant/gluante 付箋
+* Stale Vicié 失礼
+* Stringy Filandreux/filandreuse ぎざぎざ
+* Strong Fort/forte 強い
+* Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル
+* Syrupy Boisé シロップ
+* Tangy Epatant/epatante タンギー
+* Tart Tarte タルト
+* Tasteless Insipide 無味
+* Tender Tendre 入札
+* Toasted Grillé トースト
 * Tough 
 Dure
 タフ

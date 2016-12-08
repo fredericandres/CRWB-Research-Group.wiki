@@ -1,7 +1,7 @@
 French terminology English terminology Japanese terminology   Thai terminology
 
 
-French Map
+### French Map
 
 * Quelle saveur ?
 

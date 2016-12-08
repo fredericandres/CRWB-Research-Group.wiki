@@ -1,5 +1,8 @@
-[test](test)
-French terminology English terminology Japanese terminology   Thai terminology
+
+<h1 id="frenchterm">French terminology</h1> 
+<h1 id="englishterm">English terminology</h1>
+<h1 id="Japanterm">Japan terminology</h1>     
+<h1 id="Thaiterm">Thai terminology </h1>
 
 
 ### French Map

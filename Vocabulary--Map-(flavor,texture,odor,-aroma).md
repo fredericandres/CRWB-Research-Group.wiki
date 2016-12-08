@@ -12,7 +12,7 @@
 
 * Quelle odeur ?
 
-![odeur](https://cloud.githubusercontent.com/assets/9721645/20959505/a5eeef1a-bc9e-11e6-960e-4a81ce266cb2.jpeg)
+![odeur](https://cloud.githubusercontent.com/assets/9721645/21001639/f583d074-bd64-11e6-9fd0-0f7210ddef5d.png)
 
 * Quel arome ?
 

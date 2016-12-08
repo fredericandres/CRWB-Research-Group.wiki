@@ -1,3 +1,4 @@
+<a href="#frenchterm">French</a> <a href="#englishterm">English</a>
 
 <h2 id="frenchterm">French terminology map</h2> 
 

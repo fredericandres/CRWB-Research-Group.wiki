@@ -2,8 +2,6 @@
 
 <h2 name="frenchterm">French terminology map</h2> 
 
-### French Map
-
 * Quelle saveur ?
 
 ![saveur](https://cloud.githubusercontent.com/assets/9721645/20947217/8ac65518-bc51-11e6-934e-976760c81dfe.jpeg)
@@ -18,5 +16,15 @@
 * Quel arome ?
 
 <h2 name="englishterm">English terminology map</h2>
-<h2 name="japanterm">Japan terminology map</h2>     
+
+* Which taste ?
+
+* Which texture ?
+
+
+* Which odor ?
+
+
+<h2 name="japanterm">Japan terminology map</h2>    
+ 
 <h2 name="thaiterm">Thai terminology map</h2>

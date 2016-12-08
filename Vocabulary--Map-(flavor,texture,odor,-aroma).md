@@ -19,7 +19,7 @@
 <h2 name="englishterm">English terminology map</h2>
 
 * Which taste ?
-
+![Taste](https://cloud.githubusercontent.com/assets/9721645/21002630/1d1be162-bd6a-11e6-96de-8e10ccc159b7.png)
 
 * Which texture ?
 

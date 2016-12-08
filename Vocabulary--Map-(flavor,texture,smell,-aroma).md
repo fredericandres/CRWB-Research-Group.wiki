@@ -1,6 +1,6 @@
-<a href="#englishterm">English</a><a href="#frenchterm">French</a> <a href="#jpterm">Japan</a> <a href="#thaiterm">Thai</a>
+<a href="#englishterm">English</a> <a href="#frenchterm">French</a> <a href="#jpterm">Japan</a> <a href="#thaiterm">Thai</a>
 
-<h2 id="frenchterm">French terminology map</h2> 
+<h2 id="#frenchterm">French terminology map</h2> 
 
 ### French Map
 

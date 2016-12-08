@@ -1,9 +1,5 @@
 
-<h1 id="frenchterm">French terminology</h1> 
-<h1 id="englishterm">English terminology</h1>
-<h1 id="Japanterm">Japan terminology</h1>     
-<h1 id="Thaiterm">Thai terminology </h1>
-
+<h2 id="frenchterm">French terminology map</h2> 
 
 ### French Map
 
@@ -19,3 +15,7 @@
 
 ![odeur](https://cloud.githubusercontent.com/assets/9721645/20959505/a5eeef1a-bc9e-11e6-960e-4a81ce266cb2.jpeg)
 * Quel arome ?
+
+<h2 id="englishterm">English terminology map</h2>
+<h2 id="Japanterm">Japan terminology map</h2>     
+<h2 id="Thaiterm">Thai terminology map</h2>

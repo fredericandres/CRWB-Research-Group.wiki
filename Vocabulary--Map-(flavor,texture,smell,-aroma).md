@@ -1,4 +1,7 @@
-French terminology:
+French terminology English terminology Japanese terminology   Thai terminology
+
+
+French Map
 
 * Quelle saveur ?
 

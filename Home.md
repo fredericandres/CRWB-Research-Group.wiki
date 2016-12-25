@@ -4,19 +4,19 @@
 
 ### [CRWB Team](https://github.com/fredericandres/CRWB-Research-Group/wiki/CRWB-team)
 
-Abstract:  CRWB RSbench is a benchmarking initiative of CRWB research group dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe and healthy eating decision-making. 
+Abstract:  CRWB RSbench is a benchmarking initiative of CRWB (Cooking Recipe Without Borders) research group dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe and healthy eating decision-making. 
 
 
 ## 1) Goal of CRWB RSbench:
 
-The CRWB Recommendation benchmark focuses on the evaluation of the recommendation algorithms to help users in their decision making regarding cooking recipes, ingredients and health related constraints.
+The CRWB Recommendation benchmark focuses on the evaluation of recommendation algorithms to help users in their decision making regarding cooking recipes, ingredients and health related constraints.
 CRWB RSbench will evaluate recommendation services defined by an appropriateness function Urec, which predicts the appropriateness of a cooking recipe or ingredient i of a Set of cooking recipes or ingredients I, for a specific user c of a Set of users C: Urec(i,c): C x I -> R+, appropriateness score for a given user c and cooking recipe or ingredient i. 
 
 
 ## 2) What to evaluate:
 
 ### 2.1) CRWB Cooking recipes corpus.
-The purpose is to be able to evaluate the recommendation algorithm of recipe or ingredient and the quality of the results of the recommendation often ranked by relevance and/or recipe complexity.
+The purpose is to be able to evaluate recommendation algorithms of recipe or ingredient and the quality of the results of the recommendation often ranked by relevance and/or recipe complexity.
 Fig. 1 introduces the CRWB schema of cooking recipe and CRWBvoc Ontology. CRWB data set is a multi-lingual corpus. CRWB metadata description is following Dublin Core and IPTC photo metadata sets.
 
 

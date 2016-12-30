@@ -1,4 +1,4 @@
-Appendix : List of tasting terms (English, French, Japanese, Thai) (crowsourcing)
+Appendix : List of tasting terms (English, French, Japanese, Portuguese, Thai) (crowsourcing)
 
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">

@@ -3,123 +3,123 @@ Appendix : List of tasting terms (English, French, Japanese, Portuguese, Thai) (
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
 
-* Acidic acide 酸性
-* Acrid  Âcre アクリド 
-* Aged vieilli 高齢者
-* Bitter amer 苦い
-* Bittersweet doux-amer ほろ苦い
-* Bland fade ブランド
-* Burnt brûlé 燃え尽きる
-* Buttery de beurre バタフライ
-* Chalky crayeux 白亜
-* Cheesy ringard チーズ
-* Chewy mousseux チューイー
-* Chocolaty chocolat ショコラティ
-* Citrusy parfum d'agrumes シトラス
-*　Cool cool クール
-* Creamy crémeux クリーミー
-* Crispy croustillant クリスピー
-* Crumbly friable もろい
-* Crunchy croquant カリカリ
-* Crusty croustillant 焼けた
-* Doughy pâte こね粉
-* Dry Sec ドライ
-* Earthy terreux アースィー
-* Eggy saveur d'œuf 卵のよう
-* Fatty gras 発酵した
-* Fermented fermenté  ほろ苦発酵した
-* Fiery Fishy  goût de poisson. 魚のようなので、火である
-* Fizzy Flakey  Fizz Flakey フィジーフレーク
-* Flat Plat 平らな
-* Flavorful Savoureux 風味豊かな
-* Fresh  Frais 新鮮な
-* Fried Frit 揚げた
-* Fruity Fruité フルーティー
-* Full-bodied Cores フルボディ
-* Gamey  Gamey におう
-* Garlicky aillé  ガリッキー
-* Gelatinous gélatineux ゼラチン
-* Gingery gout de gingembre ギンギリ
-* Glazed Vitré 艶をかけた
-* Grainy Granuleux/granuleuse 粒状
-* Greasy Graisseux グリーシー
-* Gooey Gluant/e グーイー
-* Gritty Graveleux グリット
-* Harsh Dur/Dure 厳しい
-* Hearty Copieux ハーティー
-* Heavy Lourd ヘビー
-* Herbal à base de plantes 植物誌
-* Hot Chaud ホット
-* Icy Glacé 氷のように
+* Acidic acide 酸性 เปรี้ยว
+* Acrid  Âcre アクリド ฉุน
+* Aged vieilli 高齢者 เก่า
+* Bitter amer 苦い ขม
+* Bittersweet doux-amer ほろ苦い หวานๆขมๆ
+* Bland fade ブランド ขาดรสชาติ
+* Burnt brûlé 燃え尽きる แสบร้อน
+* Buttery de beurre バタフライ รสเนย
+* Chalky crayeux 白亜 เป็นผงๆ
+* Cheesy ringard チーズ รสชีส
+* Chewy mousseux チューイー เคี้ยวหนุบหนึบ
+* Chocolaty chocolat ショコラティ รสช็อคโกแลต
+* Citrusy parfum d'agrumes シトラス รสส้มซิตรัส
+*　Cool cool クール เย็น  
+* Creamy crémeux クリーミー รสครีม
+* Crispy croustillant クリスピー กรอบ
+* Crumbly friable もろい ร่วน
+* Crunchy croquant カリカリ กรุบ
+* Crusty croustillant 焼けた กรุบกรอบ
+* Doughy pâte こね粉 อ่อนปวกเปียก
+* Dry Sec ドライ แห้งๆ
+* Earthy terreux アースィー รสเหมือนดิน
+* Eggy saveur d'œuf 卵のよう รสไข่
+* Fatty gras 発酵した มันเยิ้ม
+* Fermented fermenté  ほろ苦発酵した ดอง
+* Fiery Fishy  goût de poisson. 魚のようなので、火である เหม็นคาว
+* Fizzy Flakey  Fizz Flakey フィジーフレーク เป็นฟองๆ
+* Flat Plat 平らな แบน
+* Flavorful Savoureux 風味豊かな รสชาติเข้มข้น
+* Fresh  Frais 新鮮な สด
+* Fried Frit 揚げた ของทอด
+* Fruity Fruité フルーティー กลิ่นผลไม้
+* Full-bodied Cores フルボディ กลมกล่อม
+* Gamey  Gamey におう กลิ่นฉุน
+* Garlicky aillé  ガリッキー กลิ่นกระเทียม
+* Gelatinous gélatineux ゼラチン เป็นวุ้นๆ
+* Gingery gout de gingembre ギンギリ รสขิง    
+* Glazed Vitré 艶をかけた มันเงา
+* Grainy Granuleux/granuleuse 粒状 เป็นเมล็ดๆ
+* Greasy Graisseux グリーシー มันเยิ้ม
+* Gooey Gluant/e グーイー เหนียว
+* Gritty Graveleux グリット ร่วนเป็นทราย
+* Harsh Dur/Dure 厳しい หยาบๆ
+* Hearty Copieux ハーティー แข็ง
+* Heavy Lourd ヘビー หนาหนัก
+* Herbal à base de plantes 植物誌 สมุนไพร
+* Hot Chaud ホット ร้อน
+* Icy Glacé 氷のように เย็น
 * Infused Infusé 煎じられた
-* Juicy Juteux ジューシー
-* Lean Maigre リーン
-* Light Lumière 光
-* Lifeless Sans vie
-* Lemony Citronné レモニー 
-* Malty Mauvais 麦芽
-* Mashed En purée マッシュド
-* Meaty De viande 充実している
-* Mellow Moelleux メロウ
-* Mild Doux マイルド
-* Minty mentholé ミンティ
-* Moist Humide モイスト
-* Mushy Détrempé ムシー
-* Nutty Noisette ナッティ  
-* Oily Huileux 油性
-* Oniony gout d’onion オニオン
-* Overripe trop mûr オーバーライド
-* Pasty Pâteux ペースト
-* Peppery Poivré ピーマン
-* Pickled Marinés 漬け物
-* Plain Pur プレーン
-* Powdery Poudreux パウダリー
-* Raw Brut 生
-* Refreshing rafraîchissant リフレッシュ
-* Rich Riches リッチ
-* Ripe Mûr 熟した
-* Roasted Rôti ロースト
-* Robust Robuste ロバスト
-* Rubbery caoutchouteux ラバーディ
-* Runny Coulant ランニー
-* Salty Salé 塩辛い
+* Juicy Juteux ジューシー ฉ่ำน้ำ
+* Lean Maigre リーン แบนบาง
+* Light Lumière 光 เบา
+* Lifeless Sans vie จืดชืด
+* Lemony Citronné レモニー เปรี้ยวเลม่อน
+* Malty Mauvais 麦芽 รสมอลต์
+* Mashed En purée マッシュド ป่น
+* Meaty De viande 充実している รสเนื้อ
+* Mellow Moelleux メロウ ฉ่ำแบบสุกงอมแล้ว
+* Mild Doux マイルド รสอ่อนนุ่ม/ไม่เข้มข้น
+* Minty mentholé ミンティ รสมินต์
+* Moist Humide モイスト เปียกๆชุ่มๆ
+* Mushy Détrempé ムシー แหยะๆเละๆ
+* Nutty Noisette ナッティ รสถั่ว 
+* Oily Huileux 油性 มีน้ำมันเยิ้ม
+* Oniony gout d’onion オニオン รสหัวหอม
+* Overripe trop mûr オーバーライド สุกเกินไป
+* Pasty Pâteux ペースト เหมือนแป้งเปียก
+* Peppery Poivré ピーマン เผ็ดร้อนพริกไทย
+* Pickled Marinés 漬け物 หมักดอง
+* Plain Pur プレーン จืด
+* Powdery Poudreux パウダリー เป็นผง
+* Raw Brut 生 ดิบ
+* Refreshing rafraîchissant リフレッシュ สดใหม่
+* Rich Riches リッチ มีรสเยอะ/เข้มข้น
+* Ripe Mûr 熟した สุก
+* Roasted Rôti ロースト ย่าง/คั่ว
+* Robust Robuste ロバスト เข้ม
+* Rubbery caoutchouteux ラバーディ ยืดๆหยุ่นๆ
+* Runny Coulant ランニー ลื่น
+* Salty Salé 塩辛い เค็ม
 * Sautéed Sauté ソテーされる
-* Savory Sarriette 味付け  
-* Seared Brûlé 擦られた
-* Seasoned chevronné 味付け
-* Sharp Pointu シャープ
-* Silky Soyeux シルキー
-* Slimy Visqueux ぬるぬる
-* Smokey Fume スモーキー
+* Savory Sarriette 味付け รสชาติดี 
+* Seared Brûlé 擦られた รสอ่อนๆ
+* Seasoned chevronné 味付け ปรุงรสแล้ว
+* Sharp Pointu シャープ รสแหลม
+* Silky Soyeux シルキー ละมุน
+* Slimy Visqueux ぬるぬる เมือกๆลื่นๆ
+* Smokey Fume スモーキー รมควัน
 * Smothered Etouffé スモーテッド
-* Smooth Lisse スムース
-* Soggy détrempé 濁った
-* Soupy épaisse et trouble スープイ
-* Sour Acide サワー
-* Spicy Epicé スパイシー
-* Spongy Spongieux/spongieuse スポンジ
-* Sticky Gluant/gluante 付箋
-* Stale Vicié 失礼
-* Stringy Filandreux/filandreuse ぎざぎざ
-* Strong Fort/forte 強い
-* Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル
-* Syrupy Boisé シロップ
-* Tangy Epatant/epatante タンギー
-* Tart Tarte タルト
-* Tasteless Insipide 無味
-* Tender Tendre 入札
-* Toasted Grillé トースト
-* Tough Dure タフ
-* Unflavored sans saveur 着心地の悪い
-* Unseasoned non assaisonné 未熟
-* Velvety Velouté ベルベット
-* Vinegary acidulé 酸っぱい
-* Watery Aqueux 水っぽい
-* Whipped Fouetté ホイップ
-* Woody Boisé ウッディー
-* Yeasty Ecumeux イースト
-* Zesty Piquant/piquante ゼスティ
-* Zingy piquant et vif ジンジ
+* Smooth Lisse スムース นุ่ม
+* Soggy détrempé 濁った แช่น้ำ
+* Soupy épaisse et trouble スープイ มีน้ำซุป
+* Sour Acide サワー เปรี้ยว
+* Spicy Epicé スパイシー เผ็ด
+* Spongy Spongieux/spongieuse スポンジ ฟู/เนื้อฟองน้ำ
+* Sticky Gluant/gluante 付箋 เหนียวหนึบ
+* Stale Vicié 失礼 เก่า/เหม็นหืน
+* Stringy Filandreux/filandreuse ぎざぎざ เหนียวแบบยืดได้
+* Strong Fort/forte 強い เข้ม
+* Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル หวานอมเปรี้ยว
+* Syrupy Boisé シロップ ไซรัป
+* Tangy Epatant/epatante タンギー เปรี้ยวคล้ายมะนาว
+* Tart Tarte タルト เปรี้ยวแบบส้มๆ
+* Tasteless Insipide 無味 รสจืด
+* Tender Tendre 入札 อ่อนนุ่ม
+* Toasted Grillé トースト ปิ้ง
+* Tough Dure タフ แข็งและเหนียว
+* Unflavored sans saveur 着心地の悪い ไม่มีรสอะไรเลย
+* Unseasoned non assaisonné 未熟 ไม่ได้ปรุงแต่ง
+* Velvety Velouté ベルベット นุ่มลื่น
+* Vinegary acidulé 酸っぱい เปรี้ยวจากน้ำส้มสายชู
+* Watery Aqueux 水っぽい มีน้ำ
+* Whipped Fouetté ホイップ เป็นฟอง 
+* Woody Boisé ウッディー คล้ายไม้
+* Yeasty Ecumeux イースト มียีสต์
+* Zesty Piquant/piquante ゼスティ มีรสชาติเข้มข้นอร่อย
+* Zingy piquant et vif ジンジ มีรสชาติดี
 
 Annex 2 
 

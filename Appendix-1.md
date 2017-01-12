@@ -16,7 +16,7 @@ Appendix : List of tasting terms (English, French, Japanese, Portuguese, Thai) (
 * Chewy mousseux チューイー เคี้ยวหนุบหนึบ
 * Chocolaty chocolat ショコラティ รสช็อคโกแลต
 * Citrusy parfum d'agrumes シトラス รสส้มซิตรัส
-*　Cool cool クール เย็น  
+* Cool cool クール เย็น  
 * Creamy crémeux クリーミー รสครีม
 * Crispy croustillant クリスピー กรอบ
 * Crumbly friable もろい ร่วน

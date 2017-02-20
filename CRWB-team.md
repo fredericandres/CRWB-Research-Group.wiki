@@ -3,12 +3,14 @@ Team:
 * Dr. Hab Frederic Andres  (NII, Japan)
 * Anderson Carlos Ferreira Da Silva (University Paris XI,France)
 * Prof. Norimichi Idehara (Tama University, Japan)
-* Watanee Jearanaiwongkul  (AIT,NII, Thailand)
+* Watanee Jearanaiwongkul (PhD student)  (AIT,NII, Thailand)
 * Dr. Rajkumar Kannan (HBC, India)
 * Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
+* Steven Picard (Lannion IUT, Rennes 1 University, France)
 * Dr. Oscar Salviano (CTI, Brazil)
 * Nicole Andres (France)
 * Nil Salviano (Brazil)
+
 
 
 Steering Committee

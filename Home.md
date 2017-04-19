@@ -33,12 +33,15 @@ CRWBvoc ontology provides a multi-lingual classification of ingredients and know
 
 It will be important to take into account subjective features (score, level of difficulty, cost, duration).
 
-Volumetry of the Cooking Recipe dataset Seed in number of Observations  and Recipes:
-* Starter dishes (42,42 )
-*  Meat-based dishes (443, 443)
-*  Fish-based dishes (to be added, to be added)
+Volumetry of the Cooking Recipe dataset Seed 2017 in number of Observations  and Recipes:
+* Starter dishes (531,531)
+*  Meat-based dishes (956, 956)
+*  Fish-based dishes (529, 529)
+* Vegetable-based dishes (205, 205)
 * Dessert (895, 895) 
 * Mixed dishes (608, 608)
+* Sauces ( to be added, to be added )
+* Cheeses (to be added, to be added)
 
 ### 2.2) Users: Users profile 
 

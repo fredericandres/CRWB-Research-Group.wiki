@@ -35,13 +35,14 @@ It will be important to take into account subjective features (score, level of d
 
 Volumetry of the Cooking Recipe dataset Seed 2017 in number of Observations  and Recipes:
 * Starter dishes (531,531)
-*  Meat-based dishes (956, 956)
-*  Fish-based dishes (529, 529)
+* Meat-based dishes (956, 956)
+* Fish-based dishes (529, 529)
 * Vegetable-based dishes (205, 205)
 * Dessert (895, 895) 
 * Mixed dishes (608, 608)
-* Sauces ( to be added, to be added )
-* Cheeses (to be added, to be added)
+* Sauces (13,13)
+* Cheeses (3,3)
+* Dish Observations (60)
 
 ### 2.2) Users: Users profile 
 

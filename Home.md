@@ -38,11 +38,11 @@ Volumetry of the Cooking Recipe dataset Seed 2017 in number of Observations  and
 * Meat-based dishes (956, 956)
 * Fish-based dishes (529, 529)
 * Vegetable-based dishes (205, 205)
-* Dessert (895, 895) 
+* Dessert dishes (895, 895) 
 * Mixed dishes (608, 608)
 * Sauces (13,13)
 * Cheeses (3,3)
-* Dish Observations (60)
+* Dish observations (60)
 
 ### 2.2) Users: Users profile 
 

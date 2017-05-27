@@ -1,4 +1,4 @@
-<a href="#englishterm">English</a> <a href="#frenchterm">French</a> <a href="#jpterm">Japan</a> <a href="#thaiterm">Thai</a>
+<a href="#englishterm">English</a> <a href="#frenchterm">French</a> <a href="#Brazilterm">Brazilian</a><a href="#jpterm">Japan</a> <a href="#thaiterm">Thai</a>
 
 <h2 name="frenchterm">French terminology map</h2> 
 
@@ -31,4 +31,6 @@
 
 <h2 name="japanterm">Japan terminology map</h2>    
  
+<h2 name="brazilterm">Brazilian terminology map</h2> 
+
 <h2 name="thaiterm">Thai terminology map</h2>

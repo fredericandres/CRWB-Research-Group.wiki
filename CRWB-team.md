@@ -2,6 +2,7 @@ Team:
 
 * Dr. Hab Frederic Andres  (NII, Japan)
 * Anderson Carlos Ferreira Da Silva (University Paris XI,France)
+* Prof. Ahmed M. Elmisery (Department of Electronics Engineering, Universidad Tecnica Federico Santa Maria,Valparaiso, Chile)
 * Prof. Norimichi Idehara (Tama University, Japan)
 * Watanee Jearanaiwongkul (PhD student)  (AIT,NII, Thailand)
 * Dr. Rajkumar Kannan (HBC, India)

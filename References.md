@@ -16,17 +16,19 @@
 
 [8] Takuma Maruyama, Yoshiyuki Kawano, and Keiji Yanai. 2012. Real-time mobile recipe recommendation system using food ingredient recognition. In Proceedings of the 2nd ACM international workshop on Interactive multimedia on mobile and portable devices (IMMPD '12). ACM, New York, NY, USA, 27-34. DOI=http://dx.doi.org/10.1145/2390821.2390830
 
-[9] Han Su, Ting-Wei Lin, Cheng-Te Li, Man-Kwan Shan, and Janet Chang. 2014. Automatic recipe cuisine classification by ingredients. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 565-570. DOI=http://dx.doi.org/10.1145/2638728.2641335
+[9] Chun-Yuen Teng, Yu-Ru Lin, and Lada A. Adamic. 2012. Recipe recommendation using ingredient networks. In Proceedings of the 4th Annual ACM Web Science Conference (WebSci '12). ACM, New York, NY, USA, 298-307. DOI=http://dx.doi.org/10.1145/2380718.2380757 
 
-[10] Kyoko Sudo, Kazuhiko Murasaki, Jun Shimamura, and Yukinobu Taniguchi. 2014. Estimating nutritional value from food images based on semantic segmentation. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 571-576. DOI=http://dx.doi.org/10.1145/2638728.2641336
+[10] Han Su, Ting-Wei Lin, Cheng-Te Li, Man-Kwan Shan, and Janet Chang. 2014. Automatic recipe cuisine classification by ingredients. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 565-570. DOI=http://dx.doi.org/10.1145/2638728.2641335
 
-[11] Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739
+[11] Kyoko Sudo, Kazuhiko Murasaki, Jun Shimamura, and Yukinobu Taniguchi. 2014. Estimating nutritional value from food images based on semantic segmentation. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 571-576. DOI=http://dx.doi.org/10.1145/2638728.2641336
 
-[12] Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644
+[12] Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739
 
-[13] Claudia Wagner, Philipp Singer, and Markus Strohmaier. 2014. Spatial and temporal patterns of online food preferences. In Proceedings of the 23rd International Conference on World Wide Web (WWW '14 Companion). ACM, New York, NY, USA, 553-554. DOI: http://dx.doi.org/10.1145/2567948.2576951
+[13] Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644
 
-[14] Asami Yajima and Ichiro Kobayashi. 2009. "Easy" Cooking Recipe Recommendation Considering User's Conditions. In Proceedings of the 2009 IEEE/WIC/ACM International Joint Conference on Web Intelligence and Intelligent Agent Technology - Volume 03 (WI-IAT '09), Vol. 3. IEEE Computer Society, Washington, DC, USA, 13-16. DOI=http://dx.doi.org/10.1109/WI-IAT.2009.219
+[14] Claudia Wagner, Philipp Singer, and Markus Strohmaier. 2014. Spatial and temporal patterns of online food preferences. In Proceedings of the 23rd International Conference on World Wide Web (WWW '14 Companion). ACM, New York, NY, USA, 553-554. DOI: http://dx.doi.org/10.1145/2567948.2576951
 
-[15] Fulya Yalvaç, Veranika Lim, Jun Hu, Mathias Funk, and Matthias Rauterberg. 2014. Social recipe recommendation to reduce food waste. In CHI '14 Extended Abstracts on Human Factors in Computing Systems (CHI EA '14). ACM, New York, NY, USA, 2431-2436. DOI=http://dx.doi.org/10.1145/2559206.2581226
+[15] Asami Yajima and Ichiro Kobayashi. 2009. "Easy" Cooking Recipe Recommendation Considering User's Conditions. In Proceedings of the 2009 IEEE/WIC/ACM International Joint Conference on Web Intelligence and Intelligent Agent Technology - Volume 03 (WI-IAT '09), Vol. 3. IEEE Computer Society, Washington, DC, USA, 13-16. DOI=http://dx.doi.org/10.1109/WI-IAT.2009.219
+
+[16] Fulya Yalvaç, Veranika Lim, Jun Hu, Mathias Funk, and Matthias Rauterberg. 2014. Social recipe recommendation to reduce food waste. In CHI '14 Extended Abstracts on Human Factors in Computing Systems (CHI EA '14). ACM, New York, NY, USA, 2431-2436. DOI=http://dx.doi.org/10.1145/2559206.2581226
 

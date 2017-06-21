@@ -1,0 +1,46 @@
+First, make sure that you have administrator rights (I recommend you to use “sudo –s » ) and make sure that you are in the folder that contains all the scripts
+<h1>1 – Install RethinkDB</h1>
+<pre><code>source /etc/lsb-release && echo "deb http://download.rethinkdb.com/apt $DISTRIB_CODENAME main" | sudo tee /etc/apt/sources.list.d/rethinkdb.list wget -qO- https://download.rethinkdb.com/apt/pubkey.gpg | sudo apt-key add - sudo apt-get update 
+sudo apt-get install rethinkdb</code></pre>
+
+<h1>2 – Install RethinkDB’s driver</h1>
+<h2>2.1 – Install NodeJS</h2>
+<pre><code>sudo apt-get update 
+sudo apt-get install nodejs npm</code></pre>
+<h2>2.2 – Install the driver</h2>
+<pre><code>npm install rethinkdb</code></pre>
+
+<h1>3 – Install ExpressJS</h1>
+<pre><code>npm install express</code></pre>
+
+<h1>4 – Link your Deep-Learning Service</h1>
+To use your deep-learning service you need to edit the “modules” file
+<pre><code>nano modules/modules.js</code></pre>
+
+Then check for this line (line 18) :
+<pre><code>var dish = "dish"; //replace "dish" with the call to the DL service</code></pre>
+
+And replace “dish” with a call to your DL service
+
+<h1>5 – Start RethinkDB</h1>
+<pre><code>rethinkDB &</code></pre>
+Refer to https://www.rethinkdb.com/docs/config-file/ if you want to use a specific configuration (with a specific cache size for instance), please don’t change the driver port.
+
+<h1>6 – Create the observation table</h1>
+<pre><code>nodejs iniDB.js</code></pre>
+
+<h1>7 – Launch the server</h1>
+Foreground :
+<pre><code>nodejs server.js</code></pre>
+Background :
+<pre><code>nodejs server.js > stdout.txt 2> stderr.txt &</code></pre>
+
+<h1>Full Install :</h1>
+<pre><code>source /etc/lsb-release && echo "deb http://download.rethinkdb.com/apt $DISTRIB_CODENAME main" | sudo tee /etc/apt/sources.list.d/rethinkdb.list wget -qO- https://download.rethinkdb.com/apt/pubkey.gpg | sudo apt-key add - sudo apt-get update 
+sudo apt-get install rethinkdb
+sudo apt-get update 
+sudo apt-get install nodejs npm
+npm install rethinkdb
+npm install express
+rethinkDB &
+nodejs iniDB.js</code></pre>

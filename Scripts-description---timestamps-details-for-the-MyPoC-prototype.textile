@@ -1,0 +1,36 @@
+<h1>Scripts</h1>
+<h3>iniDB.js  : </h3>
+a script that will create the “observations” table in RethinkDB, if you want to use it, make sure that RethinkDB is running and use the following command (assuming that you are in the Prototype’s folder) :
+
+<pre><code>nodejs iniDB.js</code></pre>
+
+<h3>clearDB.js  : </h3>
+do the opposite of iniDB (delete the “observations” table), run it with:
+
+<pre><code>nodejs iniDB.js</code></pre>
+
+<h3>moyTimestamps.js  : </h3>
+will give you the average difference between 2 timestamps in the observations table, replace ‘arg1’ and ‘arg2’ with the desired timestamps names (defaults are ‘1’ and ‘crwbdl’) :
+
+<pre><code>nodejs moyTimestamps.js arg1 arg2</code></pre>
+
+<h3>moyTimestampsRealTime.js  :</h3>
+does the same as the previous one but the function will also give you the new value whenever a change happened in the database, use “ctrl+c” to exit the function : 
+<pre><code>nodejs moyTimestampsRealTime.js arg1 arg2</code></pre>
+
+<h3>server.js :</h3>
+	starts the server, the only http request doable is sending an observation (POST) to “<server url>/crwbdl”, to use it :
+
+<pre><code>nodejs server.js</code></pre>
+
+You might want it to run in the background (so that it won’t stop when you leave your session):
+
+<pre><code>nodejs server.js > stdout.txt 2> stderr.txt &</code></pre>
+
+***
+<h1>About timestamps</h1>
+Timestamps are stored in each tuple of the “observations” table in an array called “timestamps”.
+Timestamps have two value :
+	“value” : the exact date in milliseconds since 1 January 1970 00:00:00 UTC.
+	“step” : the “name” of the timestamp
+If you want to add additionnal timestamps, you can do it in the “crwbdl” function of the modules file by pushing it into the array but make sure that you don’t use the same step name twice (or else you will get false results with the “moy” scripts).

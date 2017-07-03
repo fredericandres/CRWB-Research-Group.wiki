@@ -9,6 +9,7 @@ Team:
 * Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
 * Steven Picard (Lannion IUT, Rennes 1 University, France)
 * Dr. Oscar Salviano (CTI, Brazil)
+* Dr. Laure Soulier (LIP6, Paris)
 * Nicole Andres (France)
 * Nil Salviano (Brazil)
 

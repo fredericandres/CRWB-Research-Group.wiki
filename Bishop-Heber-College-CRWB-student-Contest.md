@@ -9,7 +9,7 @@ using the LIMOS cluster. It demands a high level of testing skills as the proces
 2.	Real Time
 3.	Interactive
 Along with this, data quality is also an important factor in our BDRS big data testing. 
-Before testing the application, it is necessary to check the quality of data and should be considered as a part of database testing. It involves checking various characteristics like conformity, accuracy, duplication, consistency, validity,data completeness, etc.
+Before testing the RSBenchmark, it is necessary to check the quality of data and should be considered as a part of database testing. It involves checking various characteristics like conformity, accuracy, duplication, consistency, validity,data completeness, etc.
 
 ### Big Data testing
 

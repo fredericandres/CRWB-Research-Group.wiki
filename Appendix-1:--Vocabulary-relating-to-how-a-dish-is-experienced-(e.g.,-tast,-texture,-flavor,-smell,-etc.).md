@@ -1,125 +1,125 @@
-Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese) (crowsourcing)
+Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese, Korean) (crowsourcing)
 
 
 <table border="1" cellspacing="0" cellpadding="5" bordercolor="#333333">
 
-* Acidic acide 酸性 เปรี้ยว Acido
-* Acrid  Âcre アクリド ฉุน Acre
-* Aged vieilli 高齢者 เก่า  Envelhecido
-* Bitter amer 苦い ขม Amargo
-* Bittersweet doux-amer ほろ苦い หวานๆขมๆ Acridoce
-* Bland fade ブランド ขาดรสชาติ  Desbotamento suave
-* Burnt brûlé 燃え尽きる แสบร้อน Queimado
-* Buttery de beurre バタフライ รสเนย Amanteigado
-* Chalky crayeux 白亜 เป็นผงๆ Calcário
-* Cheesy ringard チーズ รสชีส Queijo
-* Chewy mousseux チューイー เคี้ยวหนุบหนึบ Mastigável
-* Chocolaty chocolat ショコラティ รสช็อคโกแลต Chocolate
-* Citrusy parfum d'agrumes シトラス รสส้มซิตรัส Cítrico
-* Cool cool クール เย็น  Legal
-* Creamy crémeux クリーミー รสครีม Cremoso
-* Crispy croustillant クリスピー กรอบ Crocante
-* Crumbly friable もろい ร่วน Amassado
-* Crunchy croquant カリカリ กรุบ Crocante
-* Crusty croustillant 焼けた กรุบกรอบ Duro
-* Doughy pâte こね粉 อ่อนปวกเปียก Pastoso
-* Dry Sec ドライ แห้งๆ Seco
-* Earthy terreux アースィー รสเหมือนดิน Grosseiro
-* Eggy saveur d'œuf 卵のよう รสไข่ Ovo
-* Fatty gras 発酵した มันเยิ้ม Oleoso
-* Fermented fermenté  ほろ苦発酵した ดอง Fermentado
-* Fiery Fishy  goût de poisson. 魚のようなので、火である เหม็นคาว Picante
-* Fizzy Flakey  Fizz Flakey フィジーフレーク เป็นฟองๆ Efervescente
-* Flat Plat 平らな แบน LISO
-* Flavorful Savoureux 風味豊かな รสชาติเข้มข้น Saboroso
-* Fresh  Frais 新鮮な สด Fresco
-* Fried Frit 揚げた ของทอด Frito
-* Fruity Fruité フルーティー กลิ่นผลไม้ Frutado
-* Full-bodied Cores フルボディ กลมกล่อม Encorpado
-* Gamey  Gamey におう กลิ่นฉุน 
-* Garlicky aillé  ガリッキー กลิ่นกระเทียม Garli
-* Gelatinous gélatineux ゼラチン เป็นวุ้นๆ Gelatinoso
-* Gingery gout de gingembre ギンギリ รสขิง Gengibre    
-* Glazed Vitré 艶をかけた มันเงา Acetinado
-* Grainy Granuleux/granuleuse 粒状 เป็นเมล็ดๆ Granulado
-* Greasy Graisseux グリーシー มันเยิ้ม Gorduroso
-* Gooey Gluant/e グーイー เหนียว Pegajoso
+* Acidic acide 酸性 เปรี้ยว Acido 산성
+* Acrid  Âcre アクリド ฉุน Acre 아크릳
+* Aged vieilli 高齢者 เก่า  Envelhecido 고령자
+* Bitter amer 苦い ขม Amargo 쓰다
+* Bittersweet doux-amer ほろ苦い หวานๆขมๆ Acridoce 쓰고달다
+* Bland fade ブランド ขาดรสชาติ  Desbotamento suave 블랜드
+* Burnt brûlé 燃え尽きる แสบร้อน Queimado 태우다
+* Buttery de beurre バタフライ รสเนย Amanteigado 버터맛
+* Chalky crayeux 白亜 เป็นผงๆ Calcário 백아
+* Cheesy ringard チーズ รสชีส Queijo 치즈맛
+* Chewy mousseux チューイー เคี้ยวหนุบหนึบ Mastigável 무스
+* Chocolaty chocolat ショコラティ รสช็อคโกแลต Chocolate 쵸코렛맛
+* Citrusy parfum d'agrumes シトラス รสส้มซิตรัส Cítrico 시트러스
+* Cool cool クール เย็น  Legal 쿨
+* Creamy crémeux クリーミー รสครีม Cremoso 크리미
+* Crispy croustillant クリスピー กรอบ Crocante 크리스피
+* Crumbly friable もろい ร่วน Amassado 
+* Crunchy croquant カリカリ กรุบ Crocante 바삭바삭
+* Crusty croustillant 焼けた กรุบกรอบ Duro 타다
+* Doughy pâte こね粉 อ่อนปวกเปียก Pastoso 
+* Dry Sec ドライ แห้งๆ Seco 마른
+* Earthy terreux アースィー รสเหมือนดิน Grosseiro 흙맛
+* Eggy saveur d'œuf 卵のよう รสไข่ Ovo 달걀맛
+* Fatty gras 発酵した มันเยิ้ม Oleoso 발효된
+* Fermented fermenté  ほろ苦発酵した ดอง Fermentado 씁쓸하게 발효된
+* Fiery Fishy  goût de poisson. 魚のようなので、火である เหม็นคาว Picante 구운 생선맛
+* Fizzy Flakey  Fizz Flakey フィジーフレーク เป็นฟองๆ Efervescente 피지 플레이크
+* Flat Plat 平らな แบน LISO 평평한
+* Flavorful Savoureux 風味豊かな รสชาติเข้มข้น Saboroso 풍미있는
+* Fresh  Frais 新鮮な สด Fresco 신선한
+* Fried Frit 揚げた ของทอด Frito 튀긴
+* Fruity Fruité フルーティー กลิ่นผลไม้ Frutado 후루티
+* Full-bodied Cores フルボディ กลมกล่อม Encorpado 풀 보디
+* Gamey  Gamey におう กลิ่นฉุน  냄새나는
+* Garlicky aillé  ガリッキー กลิ่นกระเทียม Garli 마늘맛
+* Gelatinous gélatineux ゼラチン เป็นวุ้นๆ Gelatinoso 젤라틴
+* Gingery gout de gingembre ギンギリ รสขิง Gengibre 생강맛  
+* Glazed Vitré 艶をかけた มันเงา Acetinado 광택있는
+* Grainy Granuleux/granuleuse 粒状 เป็นเมล็ดๆ Granulado 입자
+* Greasy Graisseux グリーシー มันเยิ้ม Gorduroso 
+* Gooey Gluant/e グーイー เหนียว Pegajoso 
 * Gritty Graveleux グリット ร่วนเป็นทราย Arenoso
-* Harsh Dur/Dure 厳しい หยาบๆ Aspero
-* Hearty Copieux ハーティー แข็ง Saudável
-* Heavy Lourd ヘビー หนาหนัก Pesado, denso
-* Herbal à base de plantes 植物誌 สมุนไพร Ervas,feito com plantas
-* Hot Chaud ホット ร้อน Quente
-* Icy Glacé 氷のように เย็น Gelado
-* Infused Infusé 煎じられた Infuse
-* Juicy Juteux ジューシー ฉ่ำน้ำ Suco
-* Lean Maigre リーン แบนบาง Magro
-* Light Lumière 光 เบา Leve, Menos calorico
-* Lifeless Sans vie จืดชืด sem vida
-* Lemony Citronné レモニー เปรี้ยวเลม่อน Limao
-* Malty Mauvais 麦芽 รสมอลต์ Maltado
-* Mashed En purée マッシュド ป่น Purê
-* Meaty De viande 充実している รสเนื้อ Carne vermelha
-* Mellow Moelleux メロウ ฉ่ำแบบสุกงอมแล้ว Maduro
-* Mild Doux マイルド รสอ่อนนุ่ม/ไม่เข้มข้น Macio
-* Minty mentholé ミンティ รสมินต์ Menta
-* Moist Humide モイスト เปียกๆชุ่มๆ Úmido
-* Mushy Détrempé ムシー แหยะๆเละๆ Mole
-* Nutty Noisette ナッティ รสถั่ว Noz 
-* Oily Huileux 油性 มีน้ำมันเยิ้ม Oleoso
-* Oniony gout d’onion オニオン รสหัวหอม Cebola
-* Overripe trop mûr オーバーライド สุกเกินไป Maduro demais
-* Pasty Pâteux ペースト เหมือนแป้งเปียก Pastoso
-* Peppery Poivré ピーマン เผ็ดร้อนพริกไทย Picante
-* Pickled Marinés 漬け物 หมักดอง Em conserva
-* Plain Pur プレーン จืด Puro
-* Powdery Poudreux パウダリー เป็นผง Em Pó
-* Raw Brut 生 ดิบ Cru
-* Refreshing rafraîchissant リフレッシュ สดใหม่ Refrescante
-* Rich Riches リッチ มีรสเยอะ/เข้มข้น Abundante, Rico
-* Ripe Mûr 熟した สุก Maduro
-* Roasted Rôti ロースト ย่าง/คั่ว Torrado
-* Robust Robuste ロバスト เข้ม Robusto
+* Harsh Dur/Dure 厳しい หยาบๆ Aspero 허시
+* Hearty Copieux ハーティー แข็ง Saudável 허티
+* Heavy Lourd ヘビー หนาหนัก Pesado, denso 헤비
+* Herbal à base de plantes 植物誌 สมุนไพร Ervas,feito com plantas 식물
+* Hot Chaud ホット ร้อน Quente 뜨거운
+* Icy Glacé 氷のように เย็น Gelado 얼음같은
+* Infused Infusé 煎じられた Infuse 
+* Juicy Juteux ジューシー ฉ่ำน้ำ Suco 쥬시
+* Lean Maigre リーン แบนบาง Magro 린
+* Light Lumière 光 เบา Leve, Menos calorico 빛
+* Lifeless Sans vie จืดชืด sem vida 시들은
+* Lemony Citronné レモニー เปรี้ยวเลม่อน Limao 레몬맛
+* Malty Mauvais 麦芽 รสมอลต์ Maltado 맥아
+* Mashed En purée マッシュド ป่น Purê 맛슈드
+* Meaty De viande 充実している รสเนื้อ Carne vermelha 고기맛
+* Mellow Moelleux メロウ ฉ่ำแบบสุกงอมแล้ว Maduro 멜로우
+* Mild Doux マイルド รสอ่อนนุ่ม/ไม่เข้มข้น Macio 마일드
+* Minty mentholé ミンティ รสมินต์ Menta 민트맛
+* Moist Humide モイスト เปียกๆชุ่มๆ Úmido 모이스트
+* Mushy Détrempé ムシー แหยะๆเละๆ Mole 무쉬
+* Nutty Noisette ナッティ รสถั่ว Noz  넛츠맛
+* Oily Huileux 油性 มีน้ำมันเยิ้ม Oleoso 기름기있는
+* Oniony gout d’onion オニオン รสหัวหอม Cebola 양파맛
+* Overripe trop mûr オーバーライド สุกเกินไป Maduro demais 오브라이드
+* Pasty Pâteux ペースト เหมือนแป้งเปียก Pastoso 페스트
+* Peppery Poivré ピーマン เผ็ดร้อนพริกไทย Picante 피망맛
+* Pickled Marinés 漬け物 หมักดอง Em conserva 절임
+* Plain Pur プレーン จืด Puro 플레인
+* Powdery Poudreux パウダリー เป็นผง Em Pó 파우더리
+* Raw Brut 生 ดิบ Cru 생
+* Refreshing rafraîchissant リフレッシュ สดใหม่ Refrescante 리후렛슈
+* Rich Riches リッチ มีรสเยอะ/เข้มข้น Abundante, Rico 릿치
+* Ripe Mûr 熟した สุก Maduro 숙성
+* Roasted Rôti ロースト ย่าง/คั่ว Torrado 로스트
+* Robust Robuste ロバスト เข้ม Robusto 로바스트
 * Rubbery caoutchouteux ラバーディ ยืดๆหยุ่นๆ Borracha
-* Runny Coulant ランニー ลื่น Liquido, Escorrendo
-* Salty Salé 塩辛い เค็ม Salgado
-* Sautéed Sauté ソテーされる Estalado
-* Savory Sarriette 味付け รสชาติดี Saboroso
-* Seared Brûlé 擦られた รสอ่อนๆ Queimado
-* Seasoned chevronné 味付け ปรุงรสแล้ว Temperado
-* Sharp Pointu シャープ รสแหลม Afiado
-* Silky Soyeux シルキー ละมุน Sedoso
-* Slimy Visqueux ぬるぬる เมือกๆลื่นๆ Viscoso
-* Smokey Fume スモーキー รมควัน Defumado
+* Runny Coulant ランニー ลื่น Liquido, Escorrendo 런니
+* Salty Salé 塩辛い เค็ม Salgado 짠맛
+* Sautéed Sauté ソテーされる Estalado 소태된
+* Savory Sarriette 味付け รสชาติดี Saboroso 맛들인
+* Seared Brûlé 擦られた รสอ่อนๆ Queimado 
+* Se味付け ปรุงรสแล้ว Temperado 
+* Sharp Pointu シャープ รสแหลม Afiado 샤프
+* Silky Soyeux シルキー ละมุน Sedoso 실키
+* Slimy Visqueux ぬるぬる เมือกๆลื่นๆ Viscoso 미끌미끌한
+* Smokey Fume スモーキー รมควัน Defumado 스모키
 * Smothered Etouffé スモーテッド Sufocado
-* Smooth Lisse スムース นุ่ม Suave,liso
-* Soggy détrempé 濁った แช่น้ำ Encharcado
-* Soupy épaisse et trouble スープイ มีน้ำซุป Espesso
-* Sour Acide サワー เปรี้ยว Acido
-* Spicy Epicé スパイシー เผ็ด Picante
-* Spongy Spongieux/spongieuse スポンジ ฟู/เนื้อฟองน้ำ Esponjoso
-* Sticky Gluant/gluante 付箋 เหนียวหนึบ Pegajoso
-* Stale Vicié 失礼 เก่า/เหม็นหืน viciada
-* Stringy Filandreux/filandreuse ぎざぎざ เหนียวแบบยืดได้ Fibroso
-* Strong Fort/forte 強い เข้ม Forte
-* Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル หวานอมเปรี้ยว Açucar
-* Syrupy Boisé シロップ ไซรัป Xarope
-* Tangy Epatant/epatante タンギー เปรี้ยวคล้ายมะนาว Picante
-* Tart Tarte タルト เปรี้ยวแบบส้มๆ Azedo
-* Tasteless Insipide 無味 รสจืด Insípito
-* Tender Tendre 入札 อ่อนนุ่ม Tenro
-* Toasted Grillé トースト ปิ้ง Grelhado
-* Tough Dure タフ แข็งและเหนียว Resistente
-* Unflavored sans saveur 着心地の悪い ไม่มีรสอะไรเลย Sem Sabor
-* Unseasoned non assaisonné 未熟 ไม่ได้ปรุงแต่ง Sem Tempero
-* Velvety Velouté ベルベット นุ่มลื่น Aveludado
-* Vinegary acidulé 酸っぱい เปรี้ยวจากน้ำส้มสายชู Vinagrado
-* Watery Aqueux 水っぽい มีน้ำ Aquoso
-* Whipped Fouetté ホイップ เป็นฟอง Batido
-* Woody Boisé ウッディー คล้ายไม้ Aroma de Madeira 
-* Yeasty Ecumeux イースト มียีสต์ Fermento
-* Zesty Piquant/piquante ゼスティ มีรสชาติเข้มข้นอร่อย Sabor Picante
-* Zingy piquant et vif ジンジ มีรสชาติดี 
+* Smooth Lisse スムース นุ่ม Suave,liso 스므스
+* Soggy détrempé 濁った แช่น้ำ Encharcado 탁한
+* Soupy épaisse et trouble スープイ มีน้ำซุป Espesso 숲
+* Sour Acide サワー เปรี้ยว Acido 사와
+* Spicy Epicé スパイシー เผ็ด Picante 스파이시
+* Spongy Spongieux/spongieuse スポンジ ฟู/เนื้อฟองน้ำ Esponjoso 스폰지
+* Sticky Gluant/gluante 付箋 เหนียวหนึบ Pegajoso 
+* Stale Vicasoned chevronné ié 失礼 เก่า/เหม็นหืน viciada 실례
+* Stringy Filandreux/filandreuse ぎざぎざ เหนียวแบบยืดได้ Fibroso 
+* Strong Fort/forte 強い เข้ม Forte 강한
+* Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル หวานอมเปรี้ยว Açucar 달콤한 혹은 달고 신
+* Syrupy Boisé シロップ ไซรัป Xarope 시럽
+* Tangy Epatant/epatante タンギー เปรี้ยวคล้ายมะนาว Picante 
+* Tart Tarte タルト เปรี้ยวแบบส้มๆ Azedo 타르트
+* Tasteless Insipide 無味 รสจืด Insípito 무미한
+* Tender Tendre 入札 อ่อนนุ่ม Tenro 입찰
+* Toasted Grillé トースト ปิ้ง Grelhado 토스트
+* Tough Dure タフ แข็งและเหนียว Resistente 터프
+* Unflavored sans saveur 着心地の悪い ไม่มีรสอะไรเลย Sem Sabor 향기없는
+* Unseasoned non assaisonné 未熟 ไม่ได้ปรุงแต่ง Sem Tempero 미숙한
+* Velvety Velouté ベルベット นุ่มลื่น Aveludado 벨벳
+* Vinegary acidulé 酸っぱい เปรี้ยวจากน้ำส้มสายชู Vinagrado 신
+* Watery Aqueux 水っぽい มีน้ำ Aquoso 물같은
+* Whipped Fouetté ホイップ เป็นฟอง Batido 호잎
+* Woody Boisé ウッディー คล้ายไม้ Aroma de Madeira 웃디 
+* Yeasty Ecumeux イースト มียีสต์ Fermento 이스트
+* Zesty Piquant/piquante ゼスティ มีรสชาติเข้มข้นอร่อย Sabor Picante 제스티
+* Zingy piquant et vif ジンジ มีรสชาติดี 진지
 
 Annex 2 
 

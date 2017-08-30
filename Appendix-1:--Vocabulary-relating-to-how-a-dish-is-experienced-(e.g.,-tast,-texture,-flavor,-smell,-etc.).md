@@ -19,7 +19,7 @@ Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese, K
 * Cool cool クール เย็น  Legal 쿨
 * Creamy crémeux クリーミー รสครีม Cremoso 크리미
 * Crispy croustillant クリスピー กรอบ Crocante 크리스피
-* Crumbly friable もろい ร่วน Amassado 
+* Crumbly friable もろい ร่วน Amassado 부서지기쉬운
 * Crunchy croquant カリカリ กรุบ Crocante 바삭바삭
 * Crusty croustillant 焼けた กรุบกรอบ Duro 타다
 * Doughy pâte こね粉 อ่อนปวกเปียก Pastoso 
@@ -94,7 +94,7 @@ Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese, K
 * Smothered Etouffé スモーテッド Sufocado
 * Smooth Lisse スムース นุ่ม Suave,liso 스므스
 * Soggy détrempé 濁った แช่น้ำ Encharcado 탁한
-* épaisse et trouble スープイ มีน้ำซุป Espesso 숲
+* Soupy épaisse et trouble スープイ มีน้ำซุป Espesso 수프
 * Sour Acide サワー เปรี้ยว Acido 사와
 * Spicy Epicé スパイシー เผ็ด Picante 스파이시
 * Spongy Spongieux/spongieuse スポンジ ฟู/เนื้อฟองน้ำ Esponjoso 스폰지
@@ -104,7 +104,7 @@ Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese, K
 * Strong Fort/forte 強い เข้ม Forte 강한
 * Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル หวานอมเปรี้ยว Açucar 달콤한 혹은 달고 신
 * Syrupy Boisé シロップ ไซรัป Xarope 시럽
-* Tangy Epatant/epatante タンギー เปรี้ยวคล้ายมะนาว Picante 
+* Tangy Epatant/epatante タンギー เปรี้ยวคล้ายมะนาว Picante 쏘는맛
 * Tart Tarte タルト เปรี้ยวแบบส้มๆ Azedo 타르트
 * Tasteless Insipide 無味 รสจืด Insípito 무미한
 * Tender Tendre 入札 อ่อนนุ่ม Tenro 입찰

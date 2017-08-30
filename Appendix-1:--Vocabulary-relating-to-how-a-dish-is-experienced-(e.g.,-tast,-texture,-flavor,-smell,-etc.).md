@@ -80,12 +80,12 @@ Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese, K
 * Ripe Mûr 熟した สุก Maduro 숙성
 * Roasted Rôti ロースト ย่าง/คั่ว Torrado 로스트
 * Robust Robuste ロバスト เข้ม Robusto 로바스트
-* Rubbery caoutchouteux ラバーディ ยืดๆหยุ่นๆ Borracha
+* Rubbery caoutchouteux ラバーディ ยืดๆหยุ่นๆ Borracha 고무
 * Runny Coulant ランニー ลื่น Liquido, Escorrendo 런니
 * Salty Salé 塩辛い เค็ม Salgado 짠맛
 * Sautéed Sauté ソテーされる Estalado 소태된
 * Savory Sarriette 味付け รสชาติดี Saboroso 맛들인
-* Seared Brûlé 擦られた รสอ่อนๆ Queimado 
+* Seared Brûlé 擦られた รสอ่อนๆ Queimado 긁힌
 * Se味付け ปรุงรสแล้ว Temperado 
 * Sharp Pointu シャープ รสแหลม Afiado 샤프
 * Silky Soyeux シルキー ละมุน Sedoso 실키
@@ -94,13 +94,13 @@ Appendix : List of tasting terms (English, French, Japanese, Thai, Portuguese, K
 * Smothered Etouffé スモーテッド Sufocado
 * Smooth Lisse スムース นุ่ม Suave,liso 스므스
 * Soggy détrempé 濁った แช่น้ำ Encharcado 탁한
-* Soupy épaisse et trouble スープイ มีน้ำซุป Espesso 숲
+* épaisse et trouble スープイ มีน้ำซุป Espesso 숲
 * Sour Acide サワー เปรี้ยว Acido 사와
 * Spicy Epicé スパイシー เผ็ด Picante 스파이시
 * Spongy Spongieux/spongieuse スポンジ ฟู/เนื้อฟองน้ำ Esponjoso 스폰지
-* Sticky Gluant/gluante 付箋 เหนียวหนึบ Pegajoso 
+* Sticky Gluant/gluante 付箋 เหนียวหนึบ Pegajoso 끈적끈적한
 * Stale Vicasoned chevronné ié 失礼 เก่า/เหม็นหืน viciada 실례
-* Stringy Filandreux/filandreuse ぎざぎざ เหนียวแบบยืดได้ Fibroso 
+* Stringy Filandreux/filandreuse ぎざぎざ เหนียวแบบยืดได้ Fibroso 힘센
 * Strong Fort/forte 強い เข้ม Forte 강한
 * Sugary or sweet Sweet-and-sour Sucré ou sucré et aigre 甘いまたは甘い甘いとサワークル หวานอมเปรี้ยว Açucar 달콤한 혹은 달고 신
 * Syrupy Boisé シロップ ไซรัป Xarope 시럽

@@ -4,7 +4,7 @@
 
 ### [CRWB Team](https://github.com/fredericandres/CRWB-Research-Group/wiki/CRWB-team)
 
-Abstract:  CRWB RSbench is a benchmarking initiative of CRWB (Cooking Recipe Without Borders) research group dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe and healthy eating decision-making. 
+Abstract:  CRWB RSbench is a benchmarking initiative of CRWB (Cooking Recipes Without Border) research group dedicated to the evaluation of new algorithms and technologies for cooking recipe recommendation, access, and exploration. It offers tasks to the research community that are related to human and social aspects of cooking recipe and healthy eating decision-making. 
 
 
 ## 1) Goal of CRWB RSbench:

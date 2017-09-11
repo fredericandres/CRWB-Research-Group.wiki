@@ -42,3 +42,8 @@ Performance Testing for Big Data includes following actions
 3.	Sub-Component Performance: These systems are made up of multiple components, and it is essential to test each of these components in isolation. For example, how quickly dish observations are
  indexed and consumed, map reduce jobs, query performance, search, etc.
 
+Contest committe Chairs
+
+Assoc Prof. Frederic Andres (NII,Japan)
+Prof. William Grosky (Un Michigan, USA)
+ 

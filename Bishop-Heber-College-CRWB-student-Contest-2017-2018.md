@@ -46,5 +46,5 @@ Contest committee Chairs
 
 Prof. Rajkumar Kannan (HBC, India)
 Assoc Prof. Frederic Andres (NII,Japan)
-Prof. William Grosky (Un Michigan, USA)
+Prof. William Grosky (UMDearborn, USA)
  

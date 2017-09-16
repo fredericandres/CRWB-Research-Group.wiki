@@ -6,10 +6,9 @@ Team:
 * Prof. Norimichi Idehara (Tama University, Japan)
 * Watanee Jearanaiwongkul (PhD student)  (AIT,NII, Thailand)
 * Dr. Rajkumar Kannan (HBC, India)
-* Dr. Hidetsugu Nanba (Hiroshima City University, Japan)
-* Steven Picard (Lannion IUT, Rennes 1 University, France)
 * Dr. Oscar Salviano (CTI, Brazil)
 * Dr. Laure Soulier (LIP6, Paris)
+* Dr. Emmanuel Waller (u-psud, Paris)
 * Nicole Andres (France)
 * Nil Salviano (Brazil)
 

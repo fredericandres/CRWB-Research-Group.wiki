@@ -1,4 +1,4 @@
-
+Japanese-English-French
 
 * たんぱく質    Protein       Protéine
 * エネルギー    Energy        Énergie

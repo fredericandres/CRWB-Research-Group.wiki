@@ -1,4 +1,7 @@
-#Homepage
-![Firstly, take a screenshot of a dish.](https://imgur.com/1uscmxS)
+1. Homepage
 
-#The returned result ![](https://imgur.com/a/UEpuw)
+![Firstly, let's take a screenshot of a dish.](https://github.com/fredericandres/CRWB-Research-Group/blob/master/Cooking-code/shot/2.png?raw=true)
+
+2. The returned result
+
+![](https://github.com/fredericandres/CRWB-Research-Group/blob/master/Cooking-code/shot/1.png?raw=true)

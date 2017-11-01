@@ -12,5 +12,8 @@ Protocol:
 * Service link with OntoSNSAligner.
 
 Application screenshots
+1. Homepage
+<img src="https://github.com/fredericandres/CRWB-Research-Group/blob/master/Cooking-code/shot/2.png?raw=true" width="300">
 
-![](https://github.com/fredericandres/CRWB-Research-Group/blob/master/Cooking-code/shot/3.png?raw=true)
+2. Return the dish name 
+<img src="https://github.com/fredericandres/CRWB-Research-Group/blob/master/Cooking-code/shot/1.png?raw=true" width="300">

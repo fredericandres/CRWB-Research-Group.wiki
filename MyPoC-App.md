@@ -11,3 +11,6 @@ Protocol:
 * Data exchange between MyPoC App and CRWB server.
 * Service link with OntoSNSAligner.
 
+Application screenshots
+
+![](https://github.com/fredericandres/CRWB-Research-Group/blob/master/Cooking-code/shot/3.png?raw=true)

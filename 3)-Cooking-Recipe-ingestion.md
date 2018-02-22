@@ -1,3 +1,5 @@
+Author: Eittipat Kraichingrith, Frederic Andres
+
 Data Ingestion service is responsible to convert raw recipe data in forms of CSV file into Linked Open Data as JSON-LD format. There are 3 major steps in data ingestion which are File Conversion, LOD Enhancement and LOD Quality Assessment. An example for data ingestion will be described in this section.
 
 First, the input data for a recipe must be a single CSV file with or without JPEG files for its photo. An example of CSV and JPEG input files are shown in Figure 1.

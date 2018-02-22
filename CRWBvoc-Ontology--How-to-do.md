@@ -1,4 +1,4 @@
-CRWBvoc supports 4 classifications (see Fig 1):
+CRWBvoc supports 6 classifications (see Fig 1):
 1. dish classification (en,fr,ja, pt)
 2. dish ingredient (en,fr, ja,pt) 
 3. food classification  (en,fr, ja,pt) 

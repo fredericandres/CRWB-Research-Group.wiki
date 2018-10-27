@@ -28,8 +28,10 @@
 
 * Claudia Wagner, Philipp Singer, and Markus Strohmaier. 2014. Spatial and temporal patterns of online food preferences. In Proceedings of the 23rd International Conference on World Wide Web (WWW '14 Companion). ACM, New York, NY, USA, 553-554. DOI: http://dx.doi.org/10.1145/2567948.2576951
 
+* Chang Xu, Ye He, Nitin Khannan, Albert Parra, Carol Boushey, and Edward Delp. 2013. Image-based food volume estimation. In Proceedings of the 5th international workshop on Multimedia for cooking & eating activities (CEA '13). ACM, New York, NY, USA, 75-80. DOI: https://doi.org/10.1145/2506023.2506037 
 
-## learning and AI
+
+## classification, machine learning and AI
 
 * Jingjing Chen and Chong-wah Ngo. 2016. Deep-based Ingredient Recognition for Cooking Recipe Retrieval. In Proceedings of the 2016 ACM on Multimedia Conference (MM '16). ACM, New York, NY, USA, 32-41. DOI: http://dx.doi.org/10.1145/2964284.2964315
 
@@ -40,6 +42,10 @@
 
 * Shihono Karikome and Atsushi Fujii. 2010. A system for supporting dietary habits: planning menus and visualizing nutritional intake balance. In Proceedings of the 4th International Conference on Uniquitous Information Management and Communication (ICUIMC '10). ACM, New York, NY, USA, , Article 56 , 6 pages. DOI=http://dx.doi.org/10.1145/2108616.2108684
 
+* Y. He, C. Xu, N. Khanna, C. J. Boushey and E. J. Delp, "Analysis of food images: Features and classification," 2014 IEEE International Conference on Image Processing (ICIP), Paris, 2014, pp. 2744-2748.
+doi: 10.1109/ICIP.2014.7025555
+
+* S. Somatilake,  A. N.  Chalmers,  ‘An  Image-Based  Food  Classification  System’, Proceedings of Image and Vision Computing New Zealand 2007,  pp.  260–265,  Hamilton,New Zealand, December 2007.
 
 ## Food and Cooking recipes navigation
 
@@ -72,5 +78,6 @@ doi: 10.1109/DEST.2008.4635195
 * Monica Sam, Adila Alfa Krisnadhi, Cong Wang, John Gallagher, and Pascal Hitzler. 2014. An ontology design pattern for cooking recipes: classroom created. In Proceedings of the 5th International Conference on Ontology and Semantic Web Patterns - Volume 1302 (WOP'14), Victor De Boer, Aldo Gangemi, Krzysztof Janowicz, and Agnieszka Lawrynowicz (Eds.), Vol. 1302. CEUR-WS.org, Aachen, Germany, Germany, 49-60.
 
 * Ribeiro R., Batista F., Pardal J.P., Mamede N.J., Pinto H.S. (2006) Cooking an Ontology. In: Euzenat J., Domingue J. (eds) Artificial Intelligence: Methodology, Systems, and Applications. AIMSA 2006. Lecture Notes in Computer Science, vol 4183. Springer, Berlin, Heidelberg
+
 
 ## Opinion and Sentiments

@@ -64,7 +64,7 @@
 * Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644
 
 
-# Food and cooking recipe Ontology
+## Food and cooking recipe Ontology
 
 * C. Snae and M. Bruckner, "FOODS: A Food-Oriented Ontology-Driven System," 2008 2nd IEEE International Conference on Digital Ecosystems and Technologies, Phitsanulok, 2008, pp. 168-176.
 doi: 10.1109/DEST.2008.4635195
@@ -72,3 +72,5 @@ doi: 10.1109/DEST.2008.4635195
 * Monica Sam, Adila Alfa Krisnadhi, Cong Wang, John Gallagher, and Pascal Hitzler. 2014. An ontology design pattern for cooking recipes: classroom created. In Proceedings of the 5th International Conference on Ontology and Semantic Web Patterns - Volume 1302 (WOP'14), Victor De Boer, Aldo Gangemi, Krzysztof Janowicz, and Agnieszka Lawrynowicz (Eds.), Vol. 1302. CEUR-WS.org, Aachen, Germany, Germany, 49-60.
 
 * Ribeiro R., Batista F., Pardal J.P., Mamede N.J., Pinto H.S. (2006) Cooking an Ontology. In: Euzenat J., Domingue J. (eds) Artificial Intelligence: Methodology, Systems, and Applications. AIMSA 2006. Lecture Notes in Computer Science, vol 4183. Springer, Berlin, Heidelberg
+
+## Opinion and Sentiments

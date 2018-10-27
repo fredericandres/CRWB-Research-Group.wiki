@@ -86,4 +86,6 @@ doi: 10.1109/DEST.2008.4635195
 
 * S. L. Nimmagadda, S. K. Nimmagadda and H. Dreher, "Multidimensional data warehousing &amp; mining of diabetes &amp; food-domain ontologies for e-Health," 2011 9th IEEE International Conference on Industrial Informatics, Caparica, Lisbon, 2011, pp. 682-687. doi: 10.1109/INDIN.2011.6034973
 
+* A. Arwan, M. Sidiq, B. Priyambadha, H. Kristianto and R. Sarno, "Ontology and semantic matching for diabetic food recommendations," 2013 International Conference on Information Technology and Electrical Engineering (ICITEE), Yogyakarta, 2013, pp. 170-175. doi: 10.1109/ICITEED.2013.6676233
+
 ## Opinion and Sentiments

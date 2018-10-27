@@ -84,4 +84,6 @@ doi: 10.1109/DEST.2008.4635195
 
 * Hidetsugu Nanba, Yoko Doi, Miho Tsujita, Toshiyuki Takezawa, and Kazutoshi Sumiya. 2014. Construction of a cooking ontology from cooking recipes and patents. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 507-516. DOI: https://doi.org/10.1145/2638728.2641328 
 
+* S. L. Nimmagadda, S. K. Nimmagadda and H. Dreher, "Multidimensional data warehousing &amp; mining of diabetes &amp; food-domain ontologies for e-Health," 2011 9th IEEE International Conference on Industrial Informatics, Caparica, Lisbon, 2011, pp. 682-687. doi: 10.1109/INDIN.2011.6034973
+
 ## Opinion and Sentiments

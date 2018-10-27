@@ -64,6 +64,7 @@ doi: 10.1109/SIU.2014.6830647
 
 * Chun-Yuen Teng, Yu-Ru Lin, and Lada A. Adamic. 2012. Recipe recommendation using ingredient networks. In Proceedings of the 4th Annual ACM Web Science Conference (WebSci '12). ACM, New York, NY, USA, 298-307. DOI=http://dx.doi.org/10.1145/2380718.2380757 
 
+* A. Al-Nazer and T. Helmy, "Toward a Cross-Cultural and Cross-Language Multi-agent Recommendation Model for Food and Nutrition," 2012 IEEE/WIC/ACM International Conferences on Web Intelligence and Intelligent Agent Technology, Macau, 2012, pp. 245-249. doi: 10.1109/WI-IAT.2012.263
 ## Information retrieval
 
 * Micael Carvalho, Rémi Cadène, David Picard, Laure Soulier, Nicolas Thome, and Matthieu Cord. 2018. Cross-Modal Retrieval in the Cooking Context: Learning Semantic Text-Image Embeddings. In The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval (SIGIR '18). ACM, New York, NY, USA, 35-44. DOI: https://doi.org/10.1145/3209978.3210036 

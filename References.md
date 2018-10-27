@@ -70,3 +70,5 @@ Food and cooking recipe Ontology
 doi: 10.1109/DEST.2008.4635195
 
 * Monica Sam, Adila Alfa Krisnadhi, Cong Wang, John Gallagher, and Pascal Hitzler. 2014. An ontology design pattern for cooking recipes: classroom created. In Proceedings of the 5th International Conference on Ontology and Semantic Web Patterns - Volume 1302 (WOP'14), Victor De Boer, Aldo Gangemi, Krzysztof Janowicz, and Agnieszka Lawrynowicz (Eds.), Vol. 1302. CEUR-WS.org, Aachen, Germany, Germany, 49-60.
+
+* Ribeiro R., Batista F., Pardal J.P., Mamede N.J., Pinto H.S. (2006) Cooking an Ontology. In: Euzenat J., Domingue J. (eds) Artificial Intelligence: Methodology, Systems, and Applications. AIMSA 2006. Lecture Notes in Computer Science, vol 4183. Springer, Berlin, Heidelberg

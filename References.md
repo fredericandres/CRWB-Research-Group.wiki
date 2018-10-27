@@ -6,6 +6,8 @@
 
 * Marin, Javier; Biswas, Aritro; Ofli, Ferda; Hynes, Nicholas; Salvador, Amaia; Aytar, Yusuf; Weber, Ingmar; Torralba, Antonio, Recipe1M: A Dataset for Learning Cross-Modal Embeddings for Cooking Recipes and Food Images, Submitted to Transactions on Pattern Analysis and Machine Intelligence, 10/2018
 
+* Graebner, M. E., Martin, J. A., & Roundy, P. T. (2012). Qualitative data: Cooking without a recipe. Strategic Organization, 10(3), 276–284. https://doi.org/10.1177/1476127012452821
+
 ##  Evaluation
 
 * Johan Aberg. 2009. An evaluation of a meal planning system: ease of use and perceived usefulness. In Proceedings of the 23rd British HCI Group Annual Conference on People and Computers: Celebrating People and Technology (BCS-HCI '09). British Computer Society, Swinton, UK, UK, 278-287

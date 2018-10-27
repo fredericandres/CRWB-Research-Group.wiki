@@ -47,6 +47,9 @@ doi: 10.1109/ICIP.2014.7025555
 
 * S. Somatilake,  A. N.  Chalmers,  ‘An  Image-Based  Food  Classification  System’, Proceedings of Image and Vision Computing New Zealand 2007,  pp.  260–265,  Hamilton,New Zealand, December 2007.
 
+* B. Yüksel, "Automatic food recognition and automatic cooking termination by texture analysis method in camera mounted oven," 2014 22nd Signal Processing and Communications Applications Conference (SIU), Trabzon, 2014, pp. 1987-1990.
+doi: 10.1109/SIU.2014.6830647
+
 ## Food and Cooking recipes navigation
 
 * Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739

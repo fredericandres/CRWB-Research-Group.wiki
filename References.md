@@ -94,3 +94,8 @@ doi: 10.1109/DEST.2008.4635195
 * S. Albukhitan and T. Helmy, "Multilingual Food and Health Ontology Learning Using Semi-Structured and Structured Web Data Sources," 2012 IEEE/WIC/ACM International Conferences on Web Intelligence and Intelligent Agent Technology, Macau, 2012, pp. 231-235. doi: 10.1109/WI-IAT.2012.240
 
 ## Opinion and Sentiments
+
+## Services
+
+* A. H. Andrew, G. Borriello and J. Fogarty, "Simplifying mobile phone food diaries," 2013 7th International Conference on Pervasive Computing Technologies for Healthcare and Workshops, Venice, 2013, pp. 260-263.
+doi: 10.4108/icst.pervasivehealth.2013.252101

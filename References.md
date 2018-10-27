@@ -68,3 +68,5 @@ Food and cooking recipe Ontology
 
 * C. Snae and M. Bruckner, "FOODS: A Food-Oriented Ontology-Driven System," 2008 2nd IEEE International Conference on Digital Ecosystems and Technologies, Phitsanulok, 2008, pp. 168-176.
 doi: 10.1109/DEST.2008.4635195
+
+* Monica Sam, Adila Alfa Krisnadhi, Cong Wang, John Gallagher, and Pascal Hitzler. 2014. An ontology design pattern for cooking recipes: classroom created. In Proceedings of the 5th International Conference on Ontology and Semantic Web Patterns - Volume 1302 (WOP'14), Victor De Boer, Aldo Gangemi, Krzysztof Janowicz, and Agnieszka Lawrynowicz (Eds.), Vol. 1302. CEUR-WS.org, Aachen, Germany, Germany, 49-60.

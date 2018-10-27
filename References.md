@@ -12,7 +12,7 @@
 
 * Lucy Buykx and Helen Petrie. 2012. Recipe sub-goals and graphs: an evaluation by cooks. In Proceedings of the ACM multimedia 2012 workshop on Multimedia for cooking and eating activities (CEA '12). ACM, New York, NY, USA, 59-64. DOI: https://doi.org/10.1145/2390776.2390789 
 
-Knowledge extraction
+## Knowledge extraction
 
 * Corrado Boscarino, Vladimir Nedović, Nicole J. J. P. Koenderink, and Jan L. Top. 2014. Automatic extraction of ingredient's substitutes. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 559-564. DOI=http://dx.doi.org/10.1145/2638728.2641334
 
@@ -41,7 +41,7 @@ Knowledge extraction
 * Shihono Karikome and Atsushi Fujii. 2010. A system for supporting dietary habits: planning menus and visualizing nutritional intake balance. In Proceedings of the 4th International Conference on Uniquitous Information Management and Communication (ICUIMC '10). ACM, New York, NY, USA, , Article 56 , 6 pages. DOI=http://dx.doi.org/10.1145/2108616.2108684
 
 
-Food and Cooking recipes navigation
+## Food and Cooking recipes navigation
 
 * Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739
 
@@ -59,6 +59,12 @@ Food and Cooking recipes navigation
 
 * Micael Carvalho, Rémi Cadène, David Picard, Laure Soulier, Nicolas Thome, and Matthieu Cord. 2018. Cross-Modal Retrieval in the Cooking Context: Learning Semantic Text-Image Embeddings. In The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval (SIGIR '18). ACM, New York, NY, USA, 35-44. DOI: https://doi.org/10.1145/3209978.3210036 
 
-Advises and Guidance
+## Advises and Guidance
 
 * Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644
+
+
+Food and cooking recipe Ontology
+
+* C. Snae and M. Bruckner, "FOODS: A Food-Oriented Ontology-Driven System," 2008 2nd IEEE International Conference on Digital Ecosystems and Technologies, Phitsanulok, 2008, pp. 168-176.
+doi: 10.1109/DEST.2008.4635195

@@ -64,7 +64,7 @@
 * Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644
 
 
-Food and cooking recipe Ontology
+# Food and cooking recipe Ontology
 
 * C. Snae and M. Bruckner, "FOODS: A Food-Oriented Ontology-Driven System," 2008 2nd IEEE International Conference on Digital Ecosystems and Technologies, Phitsanulok, 2008, pp. 168-176.
 doi: 10.1109/DEST.2008.4635195

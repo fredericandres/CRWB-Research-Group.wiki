@@ -1,34 +1,64 @@
 # References
 
-[1] Johan Aberg. 2009. An evaluation of a meal planning system: ease of use and perceived usefulness. In Proceedings of the 23rd British HCI Group Annual Conference on People and Computers: Celebrating People and Technology (BCS-HCI '09). British Computer Society, Swinton, UK, UK, 278-287
+##  Data set
 
-[2] Corrado Boscarino, Vladimir Nedović, Nicole J. J. P. Koenderink, and Jan L. Top. 2014. Automatic extraction of ingredient's substitutes. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 559-564. DOI=http://dx.doi.org/10.1145/2638728.2641334
+* Jun Harashima, Yuichiro Someya, and Yohei Kikuta. 2017. Cookpad Image Dataset: An Image Collection as Infrastructure for Food Research. In Proceedings of the 40th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '17). ACM, New York, NY, USA, 1229-1232. DOI: https://doi.org/10.1145/3077136.3080686 
 
-[3] Alan Chamberlain and Chloe Griffiths. 2013. Taste and place: design, HCI, location and food. In Proceedings of the 5th international workshop on Multimedia for cooking & eating activities (CEA '13). ACM, New York, NY, USA, 57-62. DOI=http://dx.doi.org/10.1145/2506023.2506034
+* Marin, Javier; Biswas, Aritro; Ofli, Ferda; Hynes, Nicholas; Salvador, Amaia; Aytar, Yusuf; Weber, Ingmar; Torralba, Antonio, Recipe1M: A Dataset for Learning Cross-Modal Embeddings for Cooking Recipes and Food Images, Submitted to Transactions on Pattern Analysis and Machine Intelligence, 10/2018
 
-[4] Jingjing Chen and Chong-wah Ngo. 2016. Deep-based Ingredient Recognition for Cooking Recipe Retrieval. In Proceedings of the 2016 ACM on Multimedia Conference (MM '16). ACM, New York, NY, USA, 32-41. DOI: http://dx.doi.org/10.1145/2964284.2964315
+##  Evaluation
 
-[5] Young-joo Chung. 2012. Finding food entity relationships using user-generated data in recipe service. In Proceedings of the 21st ACM international conference on Information and knowledge management (CIKM '12). ACM, New York, NY, USA, 2611-2614. DOI=http://dx.doi.org/10.1145/2396761.2398704
+* Johan Aberg. 2009. An evaluation of a meal planning system: ease of use and perceived usefulness. In Proceedings of the 23rd British HCI Group Annual Conference on People and Computers: Celebrating People and Technology (BCS-HCI '09). British Computer Society, Swinton, UK, UK, 278-287
 
-[6] Jill Freyne and Shlomo Berkovsky. 2010. Intelligent food planning: personalized recipe recommendation. In Proceedings of the 15th international conference on Intelligent user interfaces (IUI '10). ACM, New York, NY, USA, 321-324. DOI=http://dx.doi.org/10.1145/1719970.1720021
+* Lucy Buykx and Helen Petrie. 2012. Recipe sub-goals and graphs: an evaluation by cooks. In Proceedings of the ACM multimedia 2012 workshop on Multimedia for cooking and eating activities (CEA '12). ACM, New York, NY, USA, 59-64. DOI: https://doi.org/10.1145/2390776.2390789 
 
-[7] Shihono Karikome and Atsushi Fujii. 2010. A system for supporting dietary habits: planning menus and visualizing nutritional intake balance. In Proceedings of the 4th International Conference on Uniquitous Information Management and Communication (ICUIMC '10). ACM, New York, NY, USA, , Article 56 , 6 pages. DOI=http://dx.doi.org/10.1145/2108616.2108684
+Knowledge extraction
 
-[8] Takuma Maruyama, Yoshiyuki Kawano, and Keiji Yanai. 2012. Real-time mobile recipe recommendation system using food ingredient recognition. In Proceedings of the 2nd ACM international workshop on Interactive multimedia on mobile and portable devices (IMMPD '12). ACM, New York, NY, USA, 27-34. DOI=http://dx.doi.org/10.1145/2390821.2390830
+* Corrado Boscarino, Vladimir Nedović, Nicole J. J. P. Koenderink, and Jan L. Top. 2014. Automatic extraction of ingredient's substitutes. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 559-564. DOI=http://dx.doi.org/10.1145/2638728.2641334
 
-[9] Chun-Yuen Teng, Yu-Ru Lin, and Lada A. Adamic. 2012. Recipe recommendation using ingredient networks. In Proceedings of the 4th Annual ACM Web Science Conference (WebSci '12). ACM, New York, NY, USA, 298-307. DOI=http://dx.doi.org/10.1145/2380718.2380757 
+* Young-joo Chung. 2012. Finding food entity relationships using user-generated data in recipe service. In Proceedings of the 21st ACM international conference on Information and knowledge management (CIKM '12). ACM, New York, NY, USA, 2611-2614. DOI=http://dx.doi.org/10.1145/2396761.2398704
 
-[10] Han Su, Ting-Wei Lin, Cheng-Te Li, Man-Kwan Shan, and Janet Chang. 2014. Automatic recipe cuisine classification by ingredients. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 565-570. DOI=http://dx.doi.org/10.1145/2638728.2641335
+* Alan Chamberlain and Chloe Griffiths. 2013. Taste and place: design, HCI, location and food. In Proceedings of the 5th international workshop on Multimedia for cooking & eating activities (CEA '13). ACM, New York, NY, USA, 57-62. DOI=http://dx.doi.org/10.1145/2506023.2506034
 
-[11] Kyoko Sudo, Kazuhiko Murasaki, Jun Shimamura, and Yukinobu Taniguchi. 2014. Estimating nutritional value from food images based on semantic segmentation. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 571-576. DOI=http://dx.doi.org/10.1145/2638728.2641336
+* Yasuyuki Shirai, Wataru Kobayashi, Kazuki Takei, Kengo Yoshizawa, and Naoki Sato. 2017. Discovering New Creative Mixtures of Cooking Ingredients. In Proceedings of the 9th Workshop on Multimedia for Cooking and Eating Activities in conjunction with The 2017 International Joint Conference on Artificial Intelligence (CEA2017). ACM, New York, NY, USA, 31-34. DOI: https://doi.org/10.1145/3106668.3106678 
 
-[12] Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739
+* Han Su, Ting-Wei Lin, Cheng-Te Li, Man-Kwan Shan, and Janet Chang. 2014. Automatic recipe cuisine classification by ingredients. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 565-570. DOI=http://dx.doi.org/10.1145/2638728.2641335
 
-[13] Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644
+* Kyoko Sudo, Kazuhiko Murasaki, Jun Shimamura, and Yukinobu Taniguchi. 2014. Estimating nutritional value from food images based on semantic segmentation. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 571-576. DOI=http://dx.doi.org/10.1145/2638728.2641336
 
-[14] Claudia Wagner, Philipp Singer, and Markus Strohmaier. 2014. Spatial and temporal patterns of online food preferences. In Proceedings of the 23rd International Conference on World Wide Web (WWW '14 Companion). ACM, New York, NY, USA, 553-554. DOI: http://dx.doi.org/10.1145/2567948.2576951
+* Claudia Wagner, Philipp Singer, and Markus Strohmaier. 2014. Spatial and temporal patterns of online food preferences. In Proceedings of the 23rd International Conference on World Wide Web (WWW '14 Companion). ACM, New York, NY, USA, 553-554. DOI: http://dx.doi.org/10.1145/2567948.2576951
 
-[15] Asami Yajima and Ichiro Kobayashi. 2009. "Easy" Cooking Recipe Recommendation Considering User's Conditions. In Proceedings of the 2009 IEEE/WIC/ACM International Joint Conference on Web Intelligence and Intelligent Agent Technology - Volume 03 (WI-IAT '09), Vol. 3. IEEE Computer Society, Washington, DC, USA, 13-16. DOI=http://dx.doi.org/10.1109/WI-IAT.2009.219
 
-[16] Fulya Yalvaç, Veranika Lim, Jun Hu, Mathias Funk, and Matthias Rauterberg. 2014. Social recipe recommendation to reduce food waste. In CHI '14 Extended Abstracts on Human Factors in Computing Systems (CHI EA '14). ACM, New York, NY, USA, 2431-2436. DOI=http://dx.doi.org/10.1145/2559206.2581226
+## learning and AI
 
+* Jingjing Chen and Chong-wah Ngo. 2016. Deep-based Ingredient Recognition for Cooking Recipe Retrieval. In Proceedings of the 2016 ACM on Multimedia Conference (MM '16). ACM, New York, NY, USA, 32-41. DOI: http://dx.doi.org/10.1145/2964284.2964315
+
+* Jing-Jing Chen, Chong-Wah Ngo, Fu-Li Feng, and Tat-Seng Chua. 2018. Deep Understanding of Cooking Procedure for Cross-modal Recipe Retrieval. In 2018 ACM Multimedia Conference on Multimedia Conference (MM '18). ACM, New York, NY, USA, 1020-1028. DOI: https://doi.org/10.1145/3240508.3240627 
+
+
+* Jill Freyne and Shlomo Berkovsky. 2010. Intelligent food planning: personalized recipe recommendation. In Proceedings of the 15th international conference on Intelligent user interfaces (IUI '10). ACM, New York, NY, USA, 321-324. DOI=http://dx.doi.org/10.1145/1719970.1720021
+
+* Shihono Karikome and Atsushi Fujii. 2010. A system for supporting dietary habits: planning menus and visualizing nutritional intake balance. In Proceedings of the 4th International Conference on Uniquitous Information Management and Communication (ICUIMC '10). ACM, New York, NY, USA, , Article 56 , 6 pages. DOI=http://dx.doi.org/10.1145/2108616.2108684
+
+
+Food and Cooking recipes navigation
+
+* Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739
+
+## Recommendation computing
+
+* Asami Yajima and Ichiro Kobayashi. 2009. "Easy" Cooking Recipe Recommendation Considering User's Conditions. In Proceedings of the 2009 IEEE/WIC/ACM International Joint Conference on Web Intelligence and Intelligent Agent Technology - Volume 03 (WI-IAT '09), Vol. 3. IEEE Computer Society, Washington, DC, USA, 13-16. DOI=http://dx.doi.org/10.1109/WI-IAT.2009.219
+
+* Fulya Yalvaç, Veranika Lim, Jun Hu, Mathias Funk, and Matthias Rauterberg. 2014. Social recipe recommendation to reduce food waste. In CHI '14 Extended Abstracts on Human Factors in Computing Systems (CHI EA '14). ACM, New York, NY, USA, 2431-2436. DOI=http://dx.doi.org/10.1145/2559206.2581226
+
+* Takuma Maruyama, Yoshiyuki Kawano, and Keiji Yanai. 2012. Real-time mobile recipe recommendation system using food ingredient recognition. In Proceedings of the 2nd ACM international workshop on Interactive multimedia on mobile and portable devices (IMMPD '12). ACM, New York, NY, USA, 27-34. DOI=http://dx.doi.org/10.1145/2390821.2390830
+
+* Chun-Yuen Teng, Yu-Ru Lin, and Lada A. Adamic. 2012. Recipe recommendation using ingredient networks. In Proceedings of the 4th Annual ACM Web Science Conference (WebSci '12). ACM, New York, NY, USA, 298-307. DOI=http://dx.doi.org/10.1145/2380718.2380757 
+
+## Information retrieval
+
+* Micael Carvalho, Rémi Cadène, David Picard, Laure Soulier, Nicolas Thome, and Matthieu Cord. 2018. Cross-Modal Retrieval in the Cooking Context: Learning Semantic Text-Image Embeddings. In The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval (SIGIR '18). ACM, New York, NY, USA, 35-44. DOI: https://doi.org/10.1145/3209978.3210036 
+
+Advises and Guidance
+
+* Juergen Wagner, Gijs Geleijnse, and Aart van Halteren. 2011. Guidance and support for healthy food preparation in an augmented kitchen. In Proceedings of the 2011 Workshop on Context-awareness in Retrieval and Recommendation (CaRR '11). ACM, New York, NY, USA, 47-50. DOI=http://dx.doi.org/10.1145/1961634.1961644

@@ -88,4 +88,6 @@ doi: 10.1109/DEST.2008.4635195
 
 * A. Arwan, M. Sidiq, B. Priyambadha, H. Kristianto and R. Sarno, "Ontology and semantic matching for diabetic food recommendations," 2013 International Conference on Information Technology and Electrical Engineering (ICITEE), Yogyakarta, 2013, pp. 170-175. doi: 10.1109/ICITEED.2013.6676233
 
+* S. Albukhitan and T. Helmy, "Multilingual Food and Health Ontology Learning Using Semi-Structured and Structured Web Data Sources," 2012 IEEE/WIC/ACM International Conferences on Web Intelligence and Intelligent Agent Technology, Macau, 2012, pp. 231-235. doi: 10.1109/WI-IAT.2012.240
+
 ## Opinion and Sentiments

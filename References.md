@@ -103,5 +103,7 @@ doi: 10.1109/DEST.2008.4635195
 
 ## Services
 
+* K. Kurozumi et al., "FML-based Japanese diet assessment system," 2013 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE), Hyderabad, 2013, pp. 1-6. doi: 10.1109/FUZZ-IEEE.2013.6622502
+
 * A. H. Andrew, G. Borriello and J. Fogarty, "Simplifying mobile phone food diaries," 2013 7th International Conference on Pervasive Computing Technologies for Healthcare and Workshops, Venice, 2013, pp. 260-263.
 doi: 10.4108/icst.pervasivehealth.2013.252101

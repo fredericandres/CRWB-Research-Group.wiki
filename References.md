@@ -99,13 +99,17 @@ doi: 10.1109/DEST.2008.4635195
 
 * S. Albukhitan and T. Helmy, "Multilingual Food and Health Ontology Learning Using Semi-Structured and Structured Web Data Sources," 2012 IEEE/WIC/ACM International Conferences on Web Intelligence and Intelligent Agent Technology, Macau, 2012, pp. 231-235. doi: 10.1109/WI-IAT.2012.240
 
-## Food tasting, Opinion and Sentiments
+## Food tasting, Opinion and Sentiments, express for food
 
 * Christophe Martin, Michel Visalli, Christine Lange, Pascal Schlich, Sylvie Issanchou,
 Creation of a food taste database using an in-home “taste” profile method,
 Food Quality and Preference, Volume 36, 2014, Pages 70-80, ISSN 0950-3293, https://doi.org/10.1016/j.foodqual.2014.03.005.
 
 * Nishimura, Keiichi & Maeda, Jukai & Nakamura, Kiyomi. (2018). Relationship between “Food Groups” in Standard Tables of Food Composition in Japan and “Food Taste” of Traditional Chinese Nutrition. Nippon Eiyo Shokuryo Gakkaishi. 71. 91-97. 10.4327/jsnfs.71.91. 
+
+* Naoki Shino, Ryosuke Yamanishi, Yoko Nishihara, Junichi Fukumoto, A Framework to Collect Japanese Expression for Food Taste and Texture, Procedia Computer Science, Volume 96,
+2016, Pages 1067-1074, ISSN 1877-0509, https://doi.org/10.1016/j.procs.2016.08.131.
+
 
 ## Services
 

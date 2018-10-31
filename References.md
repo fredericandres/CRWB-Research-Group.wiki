@@ -105,6 +105,8 @@ doi: 10.1109/DEST.2008.4635195
 Creation of a food taste database using an in-home “taste” profile method,
 Food Quality and Preference, Volume 36, 2014, Pages 70-80, ISSN 0950-3293, https://doi.org/10.1016/j.foodqual.2014.03.005.
 
+* Nishimura, Keiichi & Maeda, Jukai & Nakamura, Kiyomi. (2018). Relationship between “Food Groups” in Standard Tables of Food Composition in Japan and “Food Taste” of Traditional Chinese Nutrition. Nippon Eiyo Shokuryo Gakkaishi. 71. 91-97. 10.4327/jsnfs.71.91. 
+
 ## Services
 
 * K. Kurozumi et al., "FML-based Japanese diet assessment system," 2013 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE), Hyderabad, 2013, pp. 1-6. doi: 10.1109/FUZZ-IEEE.2013.6622502

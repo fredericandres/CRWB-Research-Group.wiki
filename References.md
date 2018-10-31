@@ -99,7 +99,11 @@ doi: 10.1109/DEST.2008.4635195
 
 * S. Albukhitan and T. Helmy, "Multilingual Food and Health Ontology Learning Using Semi-Structured and Structured Web Data Sources," 2012 IEEE/WIC/ACM International Conferences on Web Intelligence and Intelligent Agent Technology, Macau, 2012, pp. 231-235. doi: 10.1109/WI-IAT.2012.240
 
-## Opinion and Sentiments
+## Food tasting, Opinion and Sentiments
+
+* Christophe Martin, Michel Visalli, Christine Lange, Pascal Schlich, Sylvie Issanchou,
+Creation of a food taste database using an in-home “taste” profile method,
+Food Quality and Preference, Volume 36, 2014, Pages 70-80, ISSN 0950-3293, https://doi.org/10.1016/j.foodqual.2014.03.005.
 
 ## Services
 

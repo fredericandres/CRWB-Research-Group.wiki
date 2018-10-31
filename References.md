@@ -110,6 +110,8 @@ Food Quality and Preference, Volume 36, 2014, Pages 70-80, ISSN 0950-3293, https
 * Naoki Shino, Ryosuke Yamanishi, Yoko Nishihara, Junichi Fukumoto, A Framework to Collect Japanese Expression for Food Taste and Texture, Procedia Computer Science, Volume 96,
 2016, Pages 1067-1074, ISSN 1877-0509, https://doi.org/10.1016/j.procs.2016.08.131.
 
+* Barbara Manilla BASc, MAN, Heather H. Keller PhD, RD, Margaret R. Hedley MSc, Food Tasting as Nutrition Education For Older Adults, Canadian Journal of Dietetic Practice and Research, 2010, 71:99-102, https://doi.org/10.3148/71.1.2010.99
+
 
 ## Services
 

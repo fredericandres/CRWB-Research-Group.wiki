@@ -57,6 +57,8 @@ doi: 10.1109/SIU.2014.6830647
 
 * Martin Svensson, Kristina Höök, and Rickard Cöster. 2005. Designing and evaluating kalas: A social navigation system for food recipes. ACM Trans. Comput.-Hum. Interact. 12, 3 (September 2005), 374-400. DOI=http://dx.doi.org/10.1145/1096737.1096739
 
+* Keisuke Doman, Cheng Ying Kuai, Tomokazu Takahashi, Ichiro Ide, and Hiroshi Murase. 2012. Smart VideoCooKing: a multimedia cooking recipe browsing application on portable devices. In Proceedings of the 20th ACM international conference on Multimedia (MM '12). ACM, New York, NY, USA, 1267-1268. DOI: https://doi.org/10.1145/2393347.2396435 
+
 ## Recommendation computing
 
 * Asami Yajima and Ichiro Kobayashi. 2009. "Easy" Cooking Recipe Recommendation Considering User's Conditions. In Proceedings of the 2009 IEEE/WIC/ACM International Joint Conference on Web Intelligence and Intelligent Agent Technology - Volume 03 (WI-IAT '09), Vol. 3. IEEE Computer Society, Washington, DC, USA, 13-16. DOI=http://dx.doi.org/10.1109/WI-IAT.2009.219

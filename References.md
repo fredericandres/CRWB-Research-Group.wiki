@@ -126,3 +126,5 @@ doi: 10.1109/MC.2018.1731078
 * Jieun Shin. 2018. Modeling and Evaluating Mobile-based Interventions for Food Intake Behavior Change. In Proceedings of the 2018 ACM SIGMIS Conference on Computers and People Research (SIGMIS-CPR'18). ACM, New York, NY, USA, 185-186. DOI: https://doi.org/10.1145/3209626.3209634 
 
 * Dario Ortega Anderez, Ahmad Lotfi, and Caroline Langensiepen. 2018. A Hierarchical Approach in Food and Drink Intake Recognition Using Wearable Inertial Sensors. In Proceedings of the 11th PErvasive Technologies Related to Assistive Environments Conference (PETRA '18). ACM, New York, NY, USA, 552-557. DOI: https://doi.org/10.1145/3197768.3201542 
+
+* Yuji Goda, Sosuke Amano, Yoko Yamakata, and Kiyoharu Aizawa. 2018. Bag-of-foods: analysis of personal foodlogging data. In Proceedings of the Joint Workshop on Multimedia for Cooking and Eating Activities and Multimedia Assisted Dietary Management (CEA/MADiMa '18). ACM, New York, NY, USA, 63-66. DOI: https://doi.org/10.1145/3230519.3230596

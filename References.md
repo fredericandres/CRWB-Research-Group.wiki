@@ -77,6 +77,7 @@ doi: 10.1109/SIU.2014.6830647
 
 * Micael Carvalho, Rémi Cadène, David Picard, Laure Soulier, Nicolas Thome, and Matthieu Cord. 2018. Cross-Modal Retrieval in the Cooking Context: Learning Semantic Text-Image Embeddings. In The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval (SIGIR '18). ACM, New York, NY, USA, 35-44. DOI: https://doi.org/10.1145/3209978.3210036 
 
+* Kazuma Kusu, Hyuk-In Choi, Tomoya Kambara, Taiki Kinoshita, Takamitsu Shioi, and Kenji Hatano. 2017. Searching cooking recipes by focusing on common ingredients. In Proceedings of the 19th International Conference on Information Integration and Web-based Applications & Services (iiWAS '17), Maria Indrawan-Santiago, Matthias Steinbauer, Ivan Luiz Salvadori, Ismail Khalil, and Gabriele Anderst-Kotsis (Eds.). ACM, New York, NY, USA, 95-101. DOI: https://doi.org/10.1145/3151759.3151797 
 
 ## Advises and Guidance
 

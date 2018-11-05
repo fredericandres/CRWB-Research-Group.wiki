@@ -73,6 +73,7 @@ doi: 10.1109/SIU.2014.6830647
 
 * David Elsweiler and Morgan Harvey. 2015. Towards Automatic Meal Plan Recommendations for Balanced Nutrition. In Proceedings of the 9th ACM Conference on Recommender Systems (RecSys '15). ACM, New York, NY, USA, 313-316. DOI: https://doi.org/10.1145/2792838.2799665 
 
+
 ## Information retrieval
 
 * Micael Carvalho, Rémi Cadène, David Picard, Laure Soulier, Nicolas Thome, and Matthieu Cord. 2018. Cross-Modal Retrieval in the Cooking Context: Learning Semantic Text-Image Embeddings. In The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval (SIGIR '18). ACM, New York, NY, USA, 35-44. DOI: https://doi.org/10.1145/3209978.3210036 

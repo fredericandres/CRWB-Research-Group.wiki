@@ -122,3 +122,5 @@ doi: 10.4108/icst.pervasivehealth.2013.252101
 
 * M. O. Parra, J. Favela, L. A. Castro and A. Morales, "Monitoring Eating Behaviors for a Nutritionist E-Assistant Using Crowdsourcing," in Computer, vol. 51, no. 3, pp. 43-51, March 2018.
 doi: 10.1109/MC.2018.1731078
+
+* Jieun Shin. 2018. Modeling and Evaluating Mobile-based Interventions for Food Intake Behavior Change. In Proceedings of the 2018 ACM SIGMIS Conference on Computers and People Research (SIGMIS-CPR'18). ACM, New York, NY, USA, 185-186. DOI: https://doi.org/10.1145/3209626.3209634 

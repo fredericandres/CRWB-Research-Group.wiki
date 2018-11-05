@@ -119,3 +119,6 @@ Food Quality and Preference, Volume 36, 2014, Pages 70-80, ISSN 0950-3293, https
 
 * A. H. Andrew, G. Borriello and J. Fogarty, "Simplifying mobile phone food diaries," 2013 7th International Conference on Pervasive Computing Technologies for Healthcare and Workshops, Venice, 2013, pp. 260-263.
 doi: 10.4108/icst.pervasivehealth.2013.252101
+
+* M. O. Parra, J. Favela, L. A. Castro and A. Morales, "Monitoring Eating Behaviors for a Nutritionist E-Assistant Using Crowdsourcing," in Computer, vol. 51, no. 3, pp. 43-51, March 2018.
+doi: 10.1109/MC.2018.1731078

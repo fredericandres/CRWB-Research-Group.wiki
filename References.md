@@ -52,6 +52,9 @@ doi: 10.1109/ICIP.2014.7025555
 * B. Yüksel, "Automatic food recognition and automatic cooking termination by texture analysis method in camera mounted oven," 2014 22nd Signal Processing and Communications Applications Conference (SIU), Trabzon, 2014, pp. 1987-1990.
 doi: 10.1109/SIU.2014.6830647
 
+# Knowledge clustering
+
+* Shunsuke Hanai, Hidetsugu Nanba, and Akiyo Nadamoto. 2015. Clustering for closely similar recipes to extract spam recipes in user-generated recipe sites. In Proceedings of the 17th International Conference on Information Integration and Web-based Applications & Services (iiWAS '15). ACM, New York, NY, USA, , Article 31 , 5 pages. DOI: http://dx.doi.org/10.1145/2837185.2837269 
 
 ## Food and Cooking recipes navigation
 
@@ -137,5 +140,5 @@ doi: 10.1109/MC.2018.1731078
 
 * Ichiro Ide, Yuka Shidochi, Yuichi Nakamura, Daisuke Deguchi, Tomokazu Takahashi, and Hiroshi Murase. 2010. Multimedia Supplementation to a Cooking Recipe Text for Facilitating Its Understanding to Inexperienced Users. In Proceedings of the 2010 IEEE International Symposium on Multimedia (ISM '10). IEEE Computer Society, Washington, DC, USA, 242-247. DOI: https://doi.org/10.1109/ISM.2010.42 
 
-# Digital Gastronomy 
+## Digital Gastronomy 
 * Moran Mizrahi, Amos Golan, Ariel Bezaleli Mizrahi, Rotem Gruber, Alexander Zoonder Lachnise, and Amit Zoran. 2016. Digital Gastronomy: Methods & Recipes for Hybrid Cooking. In Proceedings of the 29th Annual Symposium on User Interface Software and Technology (UIST '16). ACM, New York, NY, USA, 541-552. DOI: https://doi.org/10.1145/2984511.2984528 

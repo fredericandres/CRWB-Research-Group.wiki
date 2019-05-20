@@ -14,6 +14,8 @@
 
 * Lucy Buykx and Helen Petrie. 2012. Recipe sub-goals and graphs: an evaluation by cooks. In Proceedings of the ACM multimedia 2012 workshop on Multimedia for cooking and eating activities (CEA '12). ACM, New York, NY, USA, 59-64. DOI: https://doi.org/10.1145/2390776.2390789 
 
+## Computer Cooking Contest
+* 
 ## Knowledge extraction
 
 * Corrado Boscarino, Vladimir Nedović, Nicole J. J. P. Koenderink, and Jan L. Top. 2014. Automatic extraction of ingredient's substitutes. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication (UbiComp '14 Adjunct). ACM, New York, NY, USA, 559-564. DOI=http://dx.doi.org/10.1145/2638728.2641334

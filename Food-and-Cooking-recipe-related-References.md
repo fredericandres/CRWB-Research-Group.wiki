@@ -36,6 +36,8 @@
 
 * Chang Xu, Ye He, Nitin Khannan, Albert Parra, Carol Boushey, and Edward Delp. 2013. Image-based food volume estimation. In Proceedings of the 5th international workshop on Multimedia for cooking & eating activities (CEA '13). ACM, New York, NY, USA, 75-80. DOI: https://doi.org/10.1145/2506023.2506037 
 
+* Minsuk Chang, Leonore V. Guillain, Hyeungshik Jung, Vivian M. Hare, Juho Kim, and Maneesh Agrawala. 2018. RecipeScape: An Interactive Tool for Analyzing Cooking Instructions at Scale. In Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems (CHI '18). ACM, New York, NY, USA, Paper 451, 12 pages. DOI: https://doi.org/10.1145/3173574.3174025 
+
 
 ## classification, machine learning and AI
 

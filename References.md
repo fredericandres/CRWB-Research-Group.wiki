@@ -137,3 +137,5 @@ doi: 10.1109/MC.2018.1731078
 
 * Ichiro Ide, Yuka Shidochi, Yuichi Nakamura, Daisuke Deguchi, Tomokazu Takahashi, and Hiroshi Murase. 2010. Multimedia Supplementation to a Cooking Recipe Text for Facilitating Its Understanding to Inexperienced Users. In Proceedings of the 2010 IEEE International Symposium on Multimedia (ISM '10). IEEE Computer Society, Washington, DC, USA, 242-247. DOI: https://doi.org/10.1109/ISM.2010.42 
 
+# Digital Gastronomy 
+* Moran Mizrahi, Amos Golan, Ariel Bezaleli Mizrahi, Rotem Gruber, Alexander Zoonder Lachnise, and Amit Zoran. 2016. Digital Gastronomy: Methods & Recipes for Hybrid Cooking. In Proceedings of the 29th Annual Symposium on User Interface Software and Technology (UIST '16). ACM, New York, NY, USA, 541-552. DOI: https://doi.org/10.1145/2984511.2984528 

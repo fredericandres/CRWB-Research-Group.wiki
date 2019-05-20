@@ -137,6 +137,3 @@ doi: 10.1109/MC.2018.1731078
 
 * Ichiro Ide, Yuka Shidochi, Yuichi Nakamura, Daisuke Deguchi, Tomokazu Takahashi, and Hiroshi Murase. 2010. Multimedia Supplementation to a Cooking Recipe Text for Facilitating Its Understanding to Inexperienced Users. In Proceedings of the 2010 IEEE International Symposium on Multimedia (ISM '10). IEEE Computer Society, Washington, DC, USA, 242-247. DOI: https://doi.org/10.1109/ISM.2010.42 
 
-## recipe browsing application
-
-* Keisuke Doman, Cheng Ying Kuai, Tomokazu Takahashi, Ichiro Ide, and Hiroshi Murase. 2012. Smart VideoCooKing: a multimedia cooking recipe browsing application on portable devices. In Proceedings of the 20th ACM international conference on Multimedia (MM '12). ACM, New York, NY, USA, 1267-1268. DOI: https://doi.org/10.1145/2393347.2396435 
